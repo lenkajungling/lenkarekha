@@ -22,7 +22,7 @@ RES = "https://rekha-yoga.reservio.com"
 PILLARS = [
     ("dech", "Dech", [("dech.html#pranajama", "Lekce: Pránájáma a dechové techniky"), ("dech.html#workshopy", "Workshop: Flow State Reset"), ("voda.html#vnitrni-ponor", "Kurz: Vnitřní ponor (u Vody)")],
      "Pránájáma, dechové techniky a tříhodinový workshop Flow State Reset. Dech je i základ kurzu Vnitřní ponor u Vody.", "relaxace-podlozka.jpg"),
-    ("pohyb", "Pohyb", [("pohyb.html#individualne", "Lekce: Individuální"), ("pohyb.html#lekce", "Lekce: Skupinové"), ("firmy.html", "Lekce: Pro firmy"), ("dech.html#workshopy", "Workshop: Flow State Reset (u Dechu)"), ("voda.html#vnitrni-ponor", "Kurz: Vnitřní ponor (u Vody)")],
+    ("pohyb", "Pohyb", [("pohyb.html#individualne", "Lekce: Individuální"), ("pohyb.html#lekce", "Lekce: Skupinové"), ("pohyb.html#kurzy", "Kurzy: leden–březen 2027"), ("firmy.html", "Lekce: Pro firmy"), ("dech.html#workshopy", "Workshop: Flow State Reset (u Dechu)"), ("voda.html#vnitrni-ponor", "Kurz: Vnitřní ponor (u Vody)")],
      "Jóga: hravá flow a integrovaná terapie ve skupině, individuální lekce a jóga pro firmy.", "pohyb-terasa.jpg"),
     ("dotek", "Dotek", [("dotek.html#intuitivni-masaz", "Intuitivní masáž")],
      "Masáž: intuitivní masáž, která spojuje sportovní masáž, aromaterapii, dech a thajskou masáž.", "dotek-ruce.jpg"),
@@ -207,7 +207,7 @@ def page(path, title, desc, body, current=None):
 
 
 def contact_form(pre, topic="", subject="Nová zpráva z webu", button="Odeslat zprávu"):
-    options = ["Úvodní lekce (nezávazná)", "Dech: pránájáma nebo workshop", "Pohyb: skupinové lekce", "Individuální lekce", "Dotek: masáž",
+    options = ["Úvodní lekce (nezávazná)", "Kurz leden–březen 2027 (středa, Přerov)", "Dech: pránájáma nebo workshop", "Pohyb: skupinové lekce", "Individuální lekce", "Dotek: masáž",
                "Voda: Vnitřní ponor", "Retreat na Bali", "Firemní lekce", "Podnikavky", "Jiné"]
     opts = "".join(f'<option{" selected" if o == topic else ""}>{o}</option>' for o in options)
     return f"""<form class="form" action="{FORM}" method="POST" data-ajax>
@@ -573,6 +573,22 @@ pillar_page("pohyb", "Pohyb", 'Pohyb bez <span class="hand">mantinelů.</span>',
 <p>Lekce probíhají v Přerově, Olomouci, Lipníku nad Bečvou a Hradčanech. Cena 200–300 Kč za lekci.</p>""",
          """<h3>Přijď na lekci</h3><p>Všechny časy najdeš v rozvrhu. Místo si rezervuj přes WhatsApp.</p>""" + ask("Rozvrh lekcí", "rozvrh.html"),
          ("lekce-studio.jpg", "Lenka upravuje pozici trojúhelníku skupině ve světlém studiu")),
+        ("kurzy", "Kurzy: leden–březen 2027", "Dvanáct středečních lekcí v Přerově",
+         f"""<p>Od ledna otevírám dva nové kurzy. Dvanáct lekcí, každou středu od <strong>6. 1. do 24. 3. 2027</strong>, ve studiu <a href="{maps('Jóga a Pilates, Žerotínovo nám. 14, 750 02 Přerov')}" target="_blank" rel="noopener">Jóga a Pilates</a> na Žerotínově náměstí.</p>
+<ul class="offer">
+<li><span><strong>Integrovaná terapie</strong> · středa 16:45–18:00 · pro všechny</span><span class="price">3 600 Kč</span></li>
+<li><span><strong>Hravá flow</strong> · středa 18:15–19:30 · pro mírně pokročilé a pokročilé</span><span class="price">3 600 Kč</span></li>
+</ul>
+<h3>Co v kurzu dostaneš</h3>
+<ul>
+<li>12 lekcí v menší skupince, takže mám čas na každého a přístup je individuálnější</li>
+<li>společnou WhatsApp skupinku pro dotazy a sdílení</li>
+<li>každý týden tip, jak si praxi přenést do běžného dne</li>
+</ul>
+<h3>Vyzkoušej si to ještě letos</h3>
+<p>Nevíš, který kurz je pro tebe? Přijď do <strong>16. 12.</strong> na jednu středeční lekci (300 Kč), vyzkoušej si ji a podle toho se přihlas na leden.</p>""",
+         f"""<h3>Přihlas se na leden</h3><p>Místa ve skupině jsou omezená. Napiš mi, o který kurz máš zájem, a pošlu ti platební údaje.</p><div class="btn-row">{ask('Přihlásit se na kurz', 'kontakt.html?tema=Kurz')}</div><p style="font-size:.95rem">Nebo rovnou na <a href="{WA}">WhatsApp</a>.</p>""",
+         None),
         ("firmy", "Lekce: Pro firmy", "Jóga a dech přímo u vás",
          """<p>Pravidelné lekce jógové terapie pro týmy v Přerově a Olomouci. Ulevují zádům a hlavě, zlepšují posturu při dlouhém sezení a posilují odolnost vůči stresu. Začínáme nezávaznou úvodní lekcí.</p>""",
          """<h3>Pro firmy</h3><p>Balíčky, ceny a reference firem najdeš na samostatné stránce.</p>""" + ask("Nabídka pro firmy", "firmy.html"),
@@ -705,8 +721,8 @@ rows = [
     ("lipnik", "Pondělí", "17:00–18:00", "Hravá flow", "", "Lipník nad Bečvou", "Frida cafe", "250 Kč"),
     ("lipnik", "Pondělí", "18:15–19:15", "Integrovaná terapie", "", "Lipník nad Bečvou", "Frida cafe", "250 Kč"),
     ("olomouc", "Úterý", "17:45–18:45", "Vnitřní ponor", "kurz, volné místo", "Olomouc", "Centrum Dákiní", "300 Kč"),
-    ("prerov", "Středa", "16:45–18:00", "Integrovaná terapie", "kurz, volné místo", "Přerov", "Jóga a Pilates", "300 Kč"),
-    ("prerov", "Středa", "18:15–19:30", "Hravá flow", "kurz, volné místo", "Přerov", "Jóga a Pilates", "300 Kč"),
+    ("prerov", "Středa", "16:45–18:00", "Integrovaná terapie", "zkus si do 16. 12., od ledna kurz", "Přerov", "Jóga a Pilates", "300 Kč"),
+    ("prerov", "Středa", "18:15–19:30", "Hravá flow", "zkus si do 16. 12., od ledna kurz", "Přerov", "Jóga a Pilates", "300 Kč"),
     ("lipnik", "Čtvrtek", "15:00–16:00", "Integrovaná terapie", "", "Lipník nad Bečvou", "Frida cafe", "250 Kč"),
     ("lipnik", "Čtvrtek", "16:15–17:15", "Hravá flow", "", "Lipník nad Bečvou", "Frida cafe", "250 Kč"),
     ("hradcany", "Čtvrtek", "18:00–19:00", "Jóga", "", "Hradčany", "Sál OÚ", "200 Kč"),
@@ -730,7 +746,7 @@ rozvrh = f"""
   <div class="wrap">
     <p class="crumbs"><a href="./">Domů</a> / Rozvrh</p>
     <h1>Rozvrh lekcí</h1>
-    <p class="lead">Přerov, Olomouc, Lipník nad Bečvou a Hradčany. Na lekci se stačí ozvat na WhatsApp nebo e-mail. Středeční lekce v Přerově a úterní v Olomouci běží jako kurzy, ale je v nich volné místo.</p>
+    <p class="lead">Přerov, Olomouc, Lipník nad Bečvou a Hradčany. Na lekci se stačí ozvat na WhatsApp nebo e-mail. Středeční lekce v Přerově si můžeš do 16. 12. vyzkoušet, od ledna poběží jako kurz. Úterní Vnitřní ponor v Olomouci je kurz, ale je v něm volné místo.</p>
   </div>
 </section>
 <section class="section">
@@ -748,7 +764,8 @@ rozvrh = f"""
         <tbody>{trs}</tbody>
       </table>
     </div>
-    <div class="blocks" style="margin-top:2rem">
+    <div class="blocks blocks-3" style="margin-top:2rem">
+      <div class="block"><span class="tag">Kurzy</span><h3>Středa v Přerově: leden–březen</h3><p>Integrovaná terapie a Hravá flow, 12 lekcí od 6. 1. do 24. 3. 2027, 3&nbsp;600&nbsp;Kč. Do 16. 12. si můžeš jednu lekci vyzkoušet.</p><a class="link-arrow" href="pohyb.html#kurzy">O kurzech →</a></div>
       <div class="block"><span class="tag">Kurz</span><h3>Vnitřní ponor</h3><p>Další běh kurzu (10 lekcí ve studiu a 1 v jámě) začíná v lednu 2027.</p><a class="link-arrow" href="voda.html#vnitrni-ponor">O kurzu →</a></div>
       <div class="block"><span class="tag">Workshop</span><h3>Flow State Reset</h3><p>So 21. 11. 2026, 9:00–12:00, studio Kineo, Mariánské Lázně, 900 Kč.</p><a class="link-arrow" href="dech.html#workshopy">O workshopu →</a></div>
     </div>

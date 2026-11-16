@@ -636,3 +636,4 @@ ol.blocks.numbered { gap: 1.8rem 2.2rem; }
 .booking-info p { margin: 0; }
 .booking-mini { background: var(--foam); border-radius: 22px; padding: 1.4rem 1.5rem; display: flex; flex-direction: column; gap: 0.6rem; align-items: flex-start; }
 .booking-mini h3, .booking-mini p { margin: 0; }
+@media (min-width: 1000px) { .blocks.blocks-3 { grid-template-columns: repeat(3, 1fr); } }
