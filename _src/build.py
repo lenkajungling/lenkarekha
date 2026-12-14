@@ -636,6 +636,7 @@ pillar_page("voda", "Voda", 'Nádech, který vydrží <span class="hand">déle.<
 </ul>
 <ul class="offer">
 <li><span>Kurz · 12 lekcí, úterý 17:45–18:45, Centrum Dákiní, Olomouc</span><span class="price">3 600 Kč</span></li>
+<li><span>Jednotlivá lekce</span><span class="price">350 Kč</span></li>
 <li><span>Lekce v jámě (Čestlice / Deep Spot) s certifikovaným instruktorem</span><span class="price">podle domluvy</span></li>
 </ul>""",
          """<h3>Další běh: 5. 1.–23. 3. 2027</h3><p>Každé úterý 17:45–18:45 v Centru Dákiní v Olomouci, 3 600 Kč. Místa ve skupině jsou omezená.</p>""" + ask("Přihlásit se na kurz", "kontakt.html?tema=Voda"),
@@ -719,8 +720,7 @@ page("firmy.html", "Pro firmy — Lenka Rekha", "Jógová terapie a dech pro fir
 
 # ======================= ROZVRH =======================
 rows = [
-    ("prerov", "Pondělí", "15:00–16:00", "Integrovaná terapie", "soukromá skupinka", "Přerov", "", ""),
-    ("olomouc", "Úterý", "17:45–18:45", "Vnitřní ponor", "kurz 5. 1.–23. 3. 2027, 12 lekcí", "Olomouc", "Centrum Dákiní", "3&nbsp;600&nbsp;Kč<small>za kurz</small>"),
+    ("olomouc", "Úterý", "17:45–18:45", "Vnitřní ponor", "kurz 5. 1.–23. 3. 2027, 12 lekcí", "Olomouc", "Centrum Dákiní", "3&nbsp;600&nbsp;Kč<small>za kurz, jednotlivě 350&nbsp;Kč</small>"),
     ("prerov", "Středa", "16:45–18:00", "Integrovaná terapie", "kurz 6. 1.–24. 3. 2027, 12 lekcí", "Přerov", "Jóga a Pilates", "3&nbsp;600&nbsp;Kč<small>za kurz, jednotlivě 350&nbsp;Kč</small>"),
     ("prerov", "Středa", "18:15–19:30", "Hravá flow", "kurz 6. 1.–24. 3. 2027, 12 lekcí", "Přerov", "Jóga a Pilates", "3&nbsp;600&nbsp;Kč<small>za kurz, jednotlivě 350&nbsp;Kč</small>"),
     ("lipnik", "Čtvrtek", "15:30–16:30", "Jóga pro začátečníky", "kurz 10 lekcí, zatím předběžně", "Lipník nad Bečvou", "Frida cafe", "2&nbsp;500&nbsp;Kč<small>za kurz</small>"),
@@ -765,7 +765,7 @@ rozvrh = f"""
     </div>
     <div class="blocks blocks-3" style="margin-top:2rem">
       <div class="block"><span class="tag">Kurzy</span><h3>Středa v Přerově: leden–březen</h3><p>Integrovaná terapie a Hravá flow, 12 lekcí od 6. 1. do 24. 3. 2027, 3&nbsp;600&nbsp;Kč za kurz, jednotlivá lekce 350&nbsp;Kč.</p><a class="link-arrow" href="pohyb.html#kurzy">O kurzech →</a></div>
-      <div class="block"><span class="tag">Kurz</span><h3>Vnitřní ponor</h3><p>Úterý v Olomouci, 5. 1.–23. 3. 2027, 3&nbsp;600&nbsp;Kč. 12 lekcí ve studiu, lekce v jámě s instruktorem se platí zvlášť.</p><a class="link-arrow" href="voda.html#vnitrni-ponor">O kurzu →</a></div>
+      <div class="block"><span class="tag">Kurz</span><h3>Vnitřní ponor</h3><p>Úterý v Olomouci, 5. 1.–23. 3. 2027, 3&nbsp;600&nbsp;Kč za kurz, jednotlivá lekce 350&nbsp;Kč. 12 lekcí ve studiu, lekce v jámě s instruktorem se platí zvlášť.</p><a class="link-arrow" href="voda.html#vnitrni-ponor">O kurzu →</a></div>
       <div class="block"><span class="tag">Workshop</span><h3>Flow State Reset</h3><p>So 21. 11. 2026, 9:00–12:00, studio Kineo, Mariánské Lázně, 900 Kč.</p><a class="link-arrow" href="dech.html#workshopy">O workshopu →</a></div>
     </div>
     <div class="btn-row" style="margin-top:2.4rem">
