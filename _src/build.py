@@ -580,7 +580,7 @@ pillar_page("pohyb", "Pohyb", 'Pohyb bez <span class="hand">mantinelů.</span>',
 <li><span><strong>Hravá flow</strong> · středa 18:15–19:30 · pro mírně pokročilé a pokročilé</span><span class="price">3 600 Kč</span></li>
 <li><span><strong>Jednotlivá lekce</strong> · když nemůžeš na celý kurz</span><span class="price">350 Kč</span></li>
 </ul>
-<p><strong>Lipník nad Bečvou:</strong> od ledna nejspíš kurz ve čtvrtek 15:30–16:30, 10 lekcí za 2 500 Kč. Termín ještě upřesňuji, napiš mi, jestli máš zájem.</p>
+<p><strong>Lipník nad Bečvou:</strong> od ledna nejspíš kurz jógy pro začátečníky ve čtvrtek 15:30–16:30, 10 lekcí za 2 500 Kč. Termín ještě upřesňuji, napiš mi, jestli máš zájem.</p>
 <h3>Co v kurzu dostaneš</h3>
 <ul>
 <li>12 lekcí v menší skupince, takže mám čas na každého a přístup je individuálnější</li>
@@ -627,15 +627,15 @@ pillar_page("voda", "Voda", 'Nádech, který vydrží <span class="hand">déle.<
     ("freediving-kanon.jpg", "Freediverka klesá mezi skalními stěnami do modré hloubky", "center 42%"),
     [
         ("vnitrni-ponor", "Kurz: Vnitřní ponor", "Příprava na freediving",
-         """<p><strong>Tohle není klasický jógový kurz. Není to ani kurz potápění.</strong> Je to deset týdnů, ve kterých zjistíš, co všechno dokáže tvůj dech a tvoje tělo, když jim dáš prostor.</p>
+         """<p><strong>Tohle není klasický jógový kurz. Není to ani kurz potápění.</strong> Je to dvanáct týdnů, ve kterých zjistíš, co všechno dokáže tvůj dech a tvoje tělo, když jim dáš prostor.</p>
 <p>Kurz propojuje metodiku AIDA s jógou, dechem a všímavostí. Nejde o čas ani hloubku. Jde o zkušenost, klid a schopnost zůstat v těle i tam, kde by tělo chtělo panikařit.</p>
 <ul>
-<li>10 lekcí ve studiu a 1 lekce ve vodě: jáma v Aquapalace Čestlice nebo Deep Spot (podle domluvy), vždy s certifikovaným instruktorem freedivingu.</li>
+<li>12 lekcí ve studiu a k tomu lekce ve vodě: jáma v Aquapalace Čestlice nebo Deep Spot (podle domluvy), vždy s certifikovaným instruktorem freedivingu. Lekce v jámě se platí zvlášť.</li>
 <li>Skupina 8–10 lidí, uzavřená podpora na WhatsAppu, týdenní domácí úkoly.</li>
 <li>Pro dospělé 25+, kteří rádi zkoušejí nové věci.</li>
 </ul>
 <ul class="offer">
-<li><span>Kurz · úterý 17:45–18:45, Centrum Dákiní, Olomouc</span><span class="price">3 600 Kč</span></li>
+<li><span>Kurz · 12 lekcí, úterý 17:45–18:45, Centrum Dákiní, Olomouc</span><span class="price">3 600 Kč</span></li>
 <li><span>Lekce v jámě (Čestlice / Deep Spot) s certifikovaným instruktorem</span><span class="price">podle domluvy</span></li>
 </ul>""",
          """<h3>Další běh: 5. 1.–23. 3. 2027</h3><p>Každé úterý 17:45–18:45 v Centru Dákiní v Olomouci, 3 600 Kč. Místa ve skupině jsou omezená.</p>""" + ask("Přihlásit se na kurz", "kontakt.html?tema=Voda"),
@@ -720,10 +720,10 @@ page("firmy.html", "Pro firmy — Lenka Rekha", "Jógová terapie a dech pro fir
 # ======================= ROZVRH =======================
 rows = [
     ("prerov", "Pondělí", "15:00–16:00", "Integrovaná terapie", "soukromá skupinka", "Přerov", "", ""),
-    ("olomouc", "Úterý", "17:45–18:45", "Vnitřní ponor", "kurz 5. 1.–23. 3. 2027", "Olomouc", "Centrum Dákiní", "3&nbsp;600&nbsp;Kč<small>za kurz</small>"),
+    ("olomouc", "Úterý", "17:45–18:45", "Vnitřní ponor", "kurz 5. 1.–23. 3. 2027, 12 lekcí", "Olomouc", "Centrum Dákiní", "3&nbsp;600&nbsp;Kč<small>za kurz</small>"),
     ("prerov", "Středa", "16:45–18:00", "Integrovaná terapie", "kurz 6. 1.–24. 3. 2027, 12 lekcí", "Přerov", "Jóga a Pilates", "3&nbsp;600&nbsp;Kč<small>za kurz, jednotlivě 350&nbsp;Kč</small>"),
     ("prerov", "Středa", "18:15–19:30", "Hravá flow", "kurz 6. 1.–24. 3. 2027, 12 lekcí", "Přerov", "Jóga a Pilates", "3&nbsp;600&nbsp;Kč<small>za kurz, jednotlivě 350&nbsp;Kč</small>"),
-    ("lipnik", "Čtvrtek", "15:30–16:30", "Jóga", "kurz 10 lekcí, zatím předběžně", "Lipník nad Bečvou", "Frida cafe", "2&nbsp;500&nbsp;Kč<small>za kurz</small>"),
+    ("lipnik", "Čtvrtek", "15:30–16:30", "Jóga pro začátečníky", "kurz 10 lekcí, zatím předběžně", "Lipník nad Bečvou", "Frida cafe", "2&nbsp;500&nbsp;Kč<small>za kurz</small>"),
     ("hradcany", "Čtvrtek", "18:00–19:00", "Jóga", "od ledna zatím nepotvrzeno", "Hradčany", "Sál OÚ", "200&nbsp;Kč"),
     ("prerov", "Neděle", "9:00–10:00", "Pránájáma", "1× měsíčně: 20. 12., další termíny brzy", "Přerov", "Studio Sangha", "300 Kč"),
 ]
@@ -765,7 +765,7 @@ rozvrh = f"""
     </div>
     <div class="blocks blocks-3" style="margin-top:2rem">
       <div class="block"><span class="tag">Kurzy</span><h3>Středa v Přerově: leden–březen</h3><p>Integrovaná terapie a Hravá flow, 12 lekcí od 6. 1. do 24. 3. 2027, 3&nbsp;600&nbsp;Kč za kurz, jednotlivá lekce 350&nbsp;Kč.</p><a class="link-arrow" href="pohyb.html#kurzy">O kurzech →</a></div>
-      <div class="block"><span class="tag">Kurz</span><h3>Vnitřní ponor</h3><p>Úterý v Olomouci, 5. 1.–23. 3. 2027, 3&nbsp;600&nbsp;Kč. Lekce ve studiu a jedna v jámě s instruktorem.</p><a class="link-arrow" href="voda.html#vnitrni-ponor">O kurzu →</a></div>
+      <div class="block"><span class="tag">Kurz</span><h3>Vnitřní ponor</h3><p>Úterý v Olomouci, 5. 1.–23. 3. 2027, 3&nbsp;600&nbsp;Kč. 12 lekcí ve studiu, lekce v jámě s instruktorem se platí zvlášť.</p><a class="link-arrow" href="voda.html#vnitrni-ponor">O kurzu →</a></div>
       <div class="block"><span class="tag">Workshop</span><h3>Flow State Reset</h3><p>So 21. 11. 2026, 9:00–12:00, studio Kineo, Mariánské Lázně, 900 Kč.</p><a class="link-arrow" href="dech.html#workshopy">O workshopu →</a></div>
     </div>
     <div class="btn-row" style="margin-top:2.4rem">
