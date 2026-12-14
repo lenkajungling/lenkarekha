@@ -90,8 +90,6 @@ def events():
                 "location": loc, "organizer": org, "performer": {"@type": "Person", "name": "Lenka Rekha"},
                 "offers": {"@type": "Offer", "price": price, "priceCurrency": "CZK", "url": url}}
     return [
-        ev("Workshop Flow State Reset", "2026-11-21T09:00+01:00", "2026-11-21T12:00+01:00", loc_kineo, "900", SITE + "dech.html#workshopy"),
-        ev("Pránájáma ve studiu Sangha", "2026-11-29T09:00+01:00", "2026-11-29T10:00+01:00", loc_sangha, "300", SITE + "dech.html#pranajama"),
         ev("Pránájáma ve studiu Sangha", "2026-12-20T09:00+01:00", "2026-12-20T10:00+01:00", loc_sangha, "300", SITE + "dech.html#pranajama"),
     ]
 

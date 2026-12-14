@@ -545,7 +545,7 @@ pillar_page("dech", "Dech", 'Dech je první <span class="hand">pohyb.</span>',
 </div>
 <p>Odneseš si konkrétní nástroje pro vědomou práci s vlastním stavem, přenositelné do každodenního života.</p>""",
          f"""<h3>Nejbližší workshop</h3>
-<ul class="offer"><li><span>So 21. 11. 2026 · 9:00–12:00 · <a href="{maps('Kineo, ' + KINEO)}" target="_blank" rel="noopener">studio Kineo, Anglická 17a, Mariánské Lázně</a></span><span class="price">900 Kč</span></li></ul>
+<ul class="offer"><li><span>Březen 2027, termín upřesním · <a href="{maps('Kineo, ' + KINEO)}" target="_blank" rel="noopener">studio Kineo, Anglická 17a, Mariánské Lázně</a></span><span class="price">900 Kč</span></li></ul>
 <p>Chceš workshop pro svou skupinu, studio nebo firmu? Napiš mi.</p>""" + ask("Přihlásit se"),
          ("lenka-tanec-smich.jpg", "Lenka se smíchem tančí ve světlém sále")),
     ],
@@ -766,7 +766,7 @@ rozvrh = f"""
     <div class="blocks blocks-3" style="margin-top:2rem">
       <div class="block"><span class="tag">Kurzy</span><h3>Středa v Přerově: leden–březen</h3><p>Integrovaná terapie a Hravá flow, 12 lekcí od 6. 1. do 24. 3. 2027, 3&nbsp;600&nbsp;Kč za kurz, jednotlivá lekce 350&nbsp;Kč.</p><a class="link-arrow" href="pohyb.html#kurzy">O kurzech →</a></div>
       <div class="block"><span class="tag">Kurz</span><h3>Vnitřní ponor</h3><p>Úterý v Olomouci, 5. 1.–23. 3. 2027, 3&nbsp;600&nbsp;Kč za kurz, jednotlivá lekce 350&nbsp;Kč. 12 lekcí ve studiu, lekce v jámě s instruktorem se platí zvlášť.</p><a class="link-arrow" href="voda.html#vnitrni-ponor">O kurzu →</a></div>
-      <div class="block"><span class="tag">Workshop</span><h3>Flow State Reset</h3><p>So 21. 11. 2026, 9:00–12:00, studio Kineo, Mariánské Lázně, 900 Kč.</p><a class="link-arrow" href="dech.html#workshopy">O workshopu →</a></div>
+      <div class="block"><span class="tag">Workshop</span><h3>Flow State Reset</h3><p>Březen 2027, studio Kineo, Mariánské Lázně, 900 Kč. Přesný termín upřesním.</p><a class="link-arrow" href="dech.html#workshopy">O workshopu →</a></div>
     </div>
     <div class="btn-row" style="margin-top:2.4rem">
       <a class="btn" href="{WA}">Rezervovat přes WhatsApp</a>
