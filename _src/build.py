@@ -17,6 +17,8 @@ GMAPS = "https://share.google/nSKn5DJrgDvnfQj9e"
 ICO = "13983237"
 FORM = "https://formspree.io/f/mdavpakp"
 RES = "https://rekha-yoga.reservio.com"
+import hashlib as _h
+VER = _h.md5((Path(__file__).resolve().parent.parent / "assets/style.css").read_bytes() + (Path(__file__).resolve().parent.parent / "assets/main.js").read_bytes()).hexdigest()[:8]
 
 # Čtyři pilíře: (slug, název, podpoložky (odkaz, text), krátký popis, fotka)
 PILLARS = [
@@ -125,7 +127,7 @@ def page(path, title, desc, body, current=None):
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="{pre}assets/fonts.css">
-<link rel="stylesheet" href="{pre}assets/style.css">
+<link rel="stylesheet" href="{pre}assets/style.css?v={VER}">
 <link rel="icon" href="{pre}favicon.ico" sizes="32x32">
 <link rel="icon" href="{pre}assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="{pre}apple-touch-icon.png">
@@ -192,7 +194,7 @@ def page(path, title, desc, body, current=None):
   </div>
 </footer>
 <div class="depth" aria-hidden="true"><span class="depth-val">−0 m</span><span class="depth-line"><span class="depth-dot"></span></span></div>
-<script src="{pre}assets/main.js"></script>
+<script src="{pre}assets/main.js?v={VER}"></script>
 </body>
 </html>
 """
