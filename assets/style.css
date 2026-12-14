@@ -483,7 +483,7 @@ td small { display: block; color: var(--muted); }
 .ref-nav button:hover { background: var(--teal-deep); color: var(--white); }
 @media (max-width: 600px) { .ref-track { grid-auto-columns: 85%; } }
 .page-photo img { object-position: center 22%; }
-.page-photo img[src$="meditace-bazen.jpg"] { object-position: center 55%; }
+.page-photo img[src$="meditace-bazen.webp"] { object-position: center 55%; }
 .roles { font-family: var(--font-hand); font-size: clamp(1.4rem, 2.4vw, 1.9rem); color: var(--teal-deep); line-height: 1.3; max-width: 34ch; }
 /* fotky v příběhu bez ořezu, aby nikdo neměl useknutý obličej */
 .tl-item figure img { width: auto; max-width: 100%; height: auto; max-height: 560px; object-fit: contain; }
@@ -507,9 +507,9 @@ td small { display: block; color: var(--muted); }
 /* vzdělání: dva sloupce, chronologicky shora dolů (nejdřív levý, pak pravý) */
 .certs { grid-template-columns: repeat(2, 1fr); grid-template-rows: repeat(4, auto); grid-auto-flow: column; max-width: none; }
 @media (max-width: 760px) { .certs { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-flow: row; } }
-.page-photo img[src$="lenka-tanec-smich.jpg"] { object-position: center 34%; }
-.story-photo img, .split-media img[src$="lenka-portret.jpg"] { object-position: center 0%; }
-.page-photo img[src$="lenka-tanec.jpg"] { object-position: center 6%; }
+.page-photo img[src$="lenka-tanec-smich.webp"] { object-position: center 34%; }
+.story-photo img, .split-media img[src$="lenka-portret.webp"] { object-position: center 0%; }
+.page-photo img[src$="lenka-tanec.webp"] { object-position: center 6%; }
 
 /* mobil: tlačítka v úvodu menší vedle sebe a dost místa nad vlnou */
 @media (max-width: 700px) {
@@ -546,18 +546,18 @@ td small { display: block; color: var(--muted); }
 
 /* Moje cesta: všechny fotky ve stejném čtvercovém formátu, výřez nastavený u každé zvlášť */
 .tl-item figure img, .tl-item.has-fig figure img { width: 100%; height: auto; max-height: none; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; }
-.tl-item figure img[src$="pred-jogou.jpg"] { object-position: 22% center; }
-.tl-item figure img[src$="indie-maisur.jpg"] { object-position: 62% center; }
-.tl-item figure img[src$="lenka-snorchl-vyrez.jpg"] { object-position: center top; }
-.tl-item figure img[src$="indie-terapie.jpg"] { object-position: center 45%; }
-.tl-item figure img[src$="prerov-navrat.jpg"] { object-position: center 35%; }
-.tl-item figure img[src$="indie-setkani.jpg"] { object-position: 22% center; }
+.tl-item figure img[src$="pred-jogou.webp"] { object-position: 22% center; }
+.tl-item figure img[src$="indie-maisur.webp"] { object-position: 62% center; }
+.tl-item figure img[src$="lenka-snorchl-vyrez.webp"] { object-position: center top; }
+.tl-item figure img[src$="indie-terapie.webp"] { object-position: center 45%; }
+.tl-item figure img[src$="prerov-navrat.webp"] { object-position: center 35%; }
+.tl-item figure img[src$="indie-setkani.webp"] { object-position: 22% center; }
 .tl-item.has-fig figure { width: 100%; max-width: 380px; justify-self: stretch; }
 
 /* menší mezery mezi sekcemi (vlna 44 px má pořád dost místa) */
 .section { padding-block: clamp(3.75rem, 6vw, 4.5rem); }
-.tl-item figure img[src$="filipiny-ponor.jpg"] { object-position: 45% center; }
-.tl-item figure img[src$="ted-a-tady.jpg"] { object-position: center 55%; }
+.tl-item figure img[src$="filipiny-ponor.webp"] { object-position: 45% center; }
+.tl-item figure img[src$="ted-a-tady.webp"] { object-position: center 55%; }
 
 /* časté otázky */
 .faq { display: flex; flex-direction: column; max-width: 860px; border-top: 1px solid var(--line); }
