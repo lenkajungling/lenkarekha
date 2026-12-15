@@ -136,6 +136,7 @@ def page(path, title, desc, body, current=None):
 {schema}
 </head>
 <body>
+<a class="skip-link" href="#obsah">Přeskočit na obsah</a>
 <header class="site-header">
   <div class="wrap">
     <div>{logo(pre, sub=False)}</div>
@@ -145,7 +146,7 @@ def page(path, title, desc, body, current=None):
   </div>
   <span class="depth-bar" aria-hidden="true"></span>
 </header>
-<main>
+<main id="obsah" tabindex="-1">
 {body}
 </main>
 <footer class="site-footer wv-up">
@@ -157,11 +158,11 @@ def page(path, title, desc, body, current=None):
         <p style="margin-top:0.8rem">Lektorka jógy a jógové terapie, průvodkyně dechem a freediverka. Lekce v Přerově, Olomouci, Lipníku nad Bečvou a Hradčanech.</p>
       </div>
       <div>
-        <h4>Dech · Pohyb · Dotek · Voda</h4>
+        <h2 class="foot-h">Dech · Pohyb · Dotek · Voda</h2>
         <ul>{svc_links}</ul>
       </div>
       <div>
-        <h4>Web</h4>
+        <h2 class="foot-h">Web</h2>
         <ul>
           <li><a href="{pre}moje-cesta.html">Moje cesta</a></li>
           <li><a href="{pre}rozvrh.html">Rozvrh</a></li>
@@ -174,7 +175,7 @@ def page(path, title, desc, body, current=None):
         </ul>
       </div>
       <div>
-        <h4>Kontakt</h4>
+        <h2 class="foot-h">Kontakt</h2>
         <ul>
           <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
           <li><a href="{WA}">WhatsApp {PHONE}</a></li>
@@ -398,7 +399,7 @@ for place, h, paras, fig in journey:
         tl.append('</div></div></section>' + band('', 'zelva-ponor.jpg', 'Lenka se noří vedle mořské želvy nad písečným dnem', '<p class="band-quote">Tentokrát už intuici nešlo umlčet rozumem.</p>', '', 'center 58%') + '<section class="section"><div class="wrap"><div class="timeline">')
     ps = "".join(f"<p>{p}</p>" for p in paras)
     f = (f'<figure><img src="assets/img/{fig[0]}" alt="{fig[1]}" loading="lazy"><figcaption>{fig[1]}</figcaption></figure>' if fig else "")
-    tl.append(f'<article class="tl-item{" has-fig" if fig else ""}" data-rv><div class="tl-place"><b>{len([x for x in tl if x.startswith("<article")]) + 1:02d}</b><span>{re.sub(r" · (\d{4})", r"<br>\1", place)}</span></div><div class="tl-text"><h2>{h}</h2>{ps}</div>{f}</article>')
+    tl.append(f'<article class="tl-item{" has-fig" if fig else ""}" data-rv><div class="tl-place"><b aria-hidden="true">{len([x for x in tl if x.startswith("<article")]) + 1:02d}</b><span>{re.sub(r" · (\d{4})", r"<br>\1", place)}</span></div><div class="tl-text"><h2>{h}</h2>{ps}</div>{f}</article>')
 
 kdo = [("kdo-01-kdo-jsem", "Kdo jsem?"), ("kdo-02-ucitelka", "učitelka"), ("kdo-03-joginka", "jogínka"), ("kdo-04-freediverka", "freediverka"),
        ("kdo-05-tanecnice", "tanečnice"), ("kdo-06-cestovatelka", "cestovatelka"), ("kdo-07-propojovatelka", "propojovatelka"), ("kdo-08-zena", "žena")]
@@ -513,7 +514,7 @@ def pillar_page(slug, name, h1, lead, hero, sections, refs, cta_title, cta_text)
         secs.append(f"""<section class="section {bg} wv-up" id="{sid}">
   <div class="wrap page-grid">
     <div>{photo}<div class="prose"><p class="eyebrow">{eyebrow}</p><h2 style="margin-top:0">{h2}</h2>{body}</div></div>
-    <aside class="aside-card">{aside}</aside>
+    <div class="aside-card">{aside}</div>
   </div>
 </section>""")
     body = f"""
@@ -699,7 +700,7 @@ firmy = f"""
       </ul>
       <p>Nejsem plátkyně DPH, ceny jsou konečné. Doprava v rámci Přerova a Olomouce zdarma. Lekce probíhají před pracovní dobou nebo po ní, bez zásahu do chodu firmy. Workshop Flow State Reset nabízím i pro týmy.</p>
     </div>
-    <aside class="aside-card"><h3>Nabídka pro váš tým</h3><p>Napište mi. Do 48 hodin se ozvu s konkrétním návrhem frekvence, formátu a ceny.</p>{ask('Poptat spolupráci')}</aside>
+    <div class="aside-card"><h3>Nabídka pro váš tým</h3><p>Napište mi. Do 48 hodin se ozvu s konkrétním návrhem frekvence, formátu a ceny.</p>{ask('Poptat spolupráci')}</div>
   </div>
 </section>
 {refs_section(["zivina", "monika"], "Co říkají firmy")}
@@ -765,6 +766,7 @@ rozvrh = f"""
         <tbody>{trs}</tbody>
       </table>
     </div>
+    <h2 class="sr-only">Kurzy a akce</h2>
     <div class="blocks blocks-3" style="margin-top:2rem">
       <div class="block"><span class="tag">Kurzy</span><h3>Středa v Přerově: leden–březen</h3><p>Integrovaná terapie a Hravá flow, 12 lekcí od 6. 1. do 24. 3. 2027, 3&nbsp;600&nbsp;Kč za kurz, jednotlivá lekce 350&nbsp;Kč.</p><a class="link-arrow" href="pohyb.html#kurzy">O kurzech →</a></div>
       <div class="block"><span class="tag">Kurz</span><h3>Vnitřní ponor</h3><p>Úterý v Olomouci, 5. 1.–23. 3. 2027, 3&nbsp;600&nbsp;Kč za kurz, jednotlivá lekce 350&nbsp;Kč. 12 lekcí ve studiu, lekce v jámě s instruktorem se platí zvlášť.</p><a class="link-arrow" href="voda.html#vnitrni-ponor">O kurzu →</a></div>
@@ -799,11 +801,11 @@ podnikavky = f"""
       <p><strong>A v roce 2027 budeme pokračovat dál, v novém formátu!</strong> Více informací brzy.</p>
       <div class="page-photo"><img src="assets/img/podnikavky-inhub.jpg" alt="Lenka s kolegyní mluví ke ženám na setkání Podnikavek v IN-HUB Přerov" style="aspect-ratio:4/5;max-width:420px;object-position:center 30%"></div>
     </div>
-    <aside class="aside-card" style="background:var(--sun-tint);color:var(--ink)" id="akce">
+    <div class="aside-card" style="background:var(--sun-tint);color:var(--ink)" id="akce">
       <h3 style="color:var(--sun-dark)">Nejbližší setkání</h3>
       <ul class="offer"><li><span><strong>15. 11. 2026</strong> · první narozeniny Podnikavek 🎉</span></li></ul>
       <p>Čas a místo ti pošlu po <a class="pod-link" href="#prihlaska">přihlášení</a>.</p>
-    </aside>
+    </div>
   </div>
 </section>
 <section class="section" style="background:var(--sun-tint)" id="vize">
@@ -862,8 +864,8 @@ kontakt = f"""
 <section class="section">
   <div class="wrap page-grid">
     <div class="form-card">{contact_form('')}</div>
-    <aside class="stack-lg">
-      <div class="booking-mini"><h3>Rezervace online</h3><p>Masáž nebo individuální lekci si zarezervuj rovnou v kalendáři.</p><a class="btn" href="{RES}" target="_blank" rel="noopener">Rezervovat termín</a></div>
+    <div class="stack-lg">
+      <div class="booking-mini"><h2 class="as-h3">Rezervace online</h2><p>Masáž nebo individuální lekci si zarezervuj rovnou v kalendáři.</p><a class="btn" href="{RES}" target="_blank" rel="noopener">Rezervovat termín</a></div>
       <ul class="contact-list">
         <li><span class="k">WhatsApp / telefon</span><a href="{WA}">{PHONE}</a></li>
         <li><span class="k">E-mail</span><a href="mailto:{EMAIL}">{EMAIL}</a></li>
@@ -871,7 +873,7 @@ kontakt = f"""
         <li><span class="k">Facebook</span><a href="{FB}">Lenka Rekha</a></li>
         <li><span class="k">Google</span><a href="{GMAPS}" target="_blank" rel="noopener">Profil a recenze</a></li>
       </ul>
-    </aside>
+    </div>
   </div>
 </section>
 <section class="section tint">
