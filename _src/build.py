@@ -538,7 +538,7 @@ pillar_page("dech", "Dech", 'Dech je první <span class="hand">pohyb.</span>',
         ("pranajama", "Lekce: Pránájáma a dechové techniky", "Klid, který si můžeš kdykoli přivolat",
          """<p><strong>Dechové techniky</strong> jsou praktické nástroje: jak prodloužit výdech, zklidnit nervový systém, soustředit se nebo prodloužit zádrž. Naučíš se je rychle a použiješ je hned, třeba před spaním, před důležitým jednáním nebo před ponorem. Propojuji je s poznatky z freedivingu.</p>
 <p><strong>Pránájáma</strong> jde hlouběji. Je to jedna z cest jógy, komplexní praxe, která pracuje s dechem, energií a pozorností zároveň. Nejde jen o techniku, ale o to, jak dech mění tvůj vnitřní stav. Potřebuje pravidelnost a čas, a o to víc ti dá.</p>""",
-         f"""<h3>Nejbližší pránájáma</h3><p>Neděle 20. 12., 9:00–10:00, <a href="{maps('Studio Sangha, ' + SANGHA)}" target="_blank" rel="noopener">studio Sangha</a> (nám. T. G. Masaryka 14), 300 Kč.</p><p>Dechové techniky tě naučím i individuálně, osobně nebo online.</p>""" + ask("Přihlásit se"),
+         f"""<h3>Pránájáma 2027</h3><p>Neděle 17. 1., 21. 2., 21. 3., 18. 4., 23. 5. a 20. 6., vždy 9:00–10:00, <a href="{maps('Studio Sangha, ' + SANGHA)}" target="_blank" rel="noopener">studio Sangha</a> (nám. T. G. Masaryka 14), 300 Kč.</p><p>Dechové techniky tě naučím i individuálně, osobně nebo online.</p>""" + ask("Přihlásit se"),
          ("lenka-tanec.jpg", "Lenka se zavřenýma očima a úsměvem v pohybu, soustředěná na dech")),
         ("workshopy", "Workshop: Flow State Reset", "Lehkost, radost a stav flow",
          """<p>Tříhodinový workshop. Praktický vhled do propojení pohybu a dechu jako nástrojů vědomé seberegulace. Bez výkonu a bez tlaku na dokonalost.</p>
@@ -583,7 +583,7 @@ pillar_page("pohyb", "Pohyb", 'Pohyb bez <span class="hand">mantinelů.</span>',
 <li><span><strong>Hravá flow</strong> · středa 18:15–19:30 · pro mírně pokročilé a pokročilé</span><span class="price">3 600 Kč</span></li>
 <li><span><strong>Jednotlivá lekce</strong> · když nemůžeš na celý kurz</span><span class="price">350 Kč</span></li>
 </ul>
-<p><strong>Lipník nad Bečvou:</strong> od ledna nejspíš kurz jógy pro začátečníky ve čtvrtek 15:30–16:30, 10 lekcí za 2 500 Kč. Termín ještě upřesňuji, napiš mi, jestli máš zájem.</p>
+<p><strong>Lipník nad Bečvou:</strong> od ledna jóga pro všechny v pondělí 17:30–18:30 a ve čtvrtek 15:30–16:30 ve Frida cafe, kurz 10 lekcí za 2 500 Kč.</p>
 <h3>Co v kurzu dostaneš</h3>
 <ul>
 <li>12 lekcí v menší skupince, takže mám čas na každého a přístup je individuálnější</li>
@@ -723,12 +723,13 @@ page("firmy.html", "Pro firmy — Lenka Rekha", "Jógová terapie a dech pro fir
 
 # ======================= ROZVRH =======================
 rows = [
+    ("lipnik", "Pondělí", "17:30–18:30", "Jóga pro všechny", "kurz 10 lekcí", "Lipník nad Bečvou", "Frida cafe", "2&nbsp;500&nbsp;Kč<small>za kurz</small>"),
     ("olomouc", "Úterý", "17:45–18:45", "Vnitřní ponor", "kurz 5. 1.–23. 3. 2027, 12 lekcí", "Olomouc", "Centrum Dákiní", "3&nbsp;600&nbsp;Kč<small>za kurz, jednotlivě 350&nbsp;Kč</small>"),
     ("prerov", "Středa", "16:45–18:00", "Integrovaná terapie", "kurz 6. 1.–24. 3. 2027, 12 lekcí", "Přerov", "Jóga a Pilates", "3&nbsp;600&nbsp;Kč<small>za kurz, jednotlivě 350&nbsp;Kč</small>"),
     ("prerov", "Středa", "18:15–19:30", "Hravá flow", "kurz 6. 1.–24. 3. 2027, 12 lekcí", "Přerov", "Jóga a Pilates", "3&nbsp;600&nbsp;Kč<small>za kurz, jednotlivě 350&nbsp;Kč</small>"),
-    ("lipnik", "Čtvrtek", "15:30–16:30", "Jóga pro začátečníky", "kurz 10 lekcí, zatím předběžně", "Lipník nad Bečvou", "Frida cafe", "2&nbsp;500&nbsp;Kč<small>za kurz</small>"),
+    ("lipnik", "Čtvrtek", "15:30–16:30", "Jóga pro všechny", "kurz 10 lekcí", "Lipník nad Bečvou", "Frida cafe", "2&nbsp;500&nbsp;Kč<small>za kurz</small>"),
     ("hradcany", "Čtvrtek", "18:00–19:00", "Jóga", "od ledna zatím nepotvrzeno", "Hradčany", "Sál OÚ", "200&nbsp;Kč"),
-    ("prerov", "Neděle", "9:00–10:00", "Pránájáma", "1× měsíčně: 20. 12., další termíny brzy", "Přerov", "Studio Sangha", "300 Kč"),
+    ("prerov", "Neděle", "9:00–10:00", "Pránájáma", "1× měsíčně: 17. 1., 21. 2., 21. 3., 18. 4., 23. 5., 20. 6.", "Přerov", "Studio Sangha", "300 Kč"),
 ]
 ADDR = {pl: a for _, pl, a in PLACES}
 
@@ -748,7 +749,7 @@ rozvrh = f"""
   <div class="wrap">
     <p class="crumbs"><a href="./">Domů</a> / Rozvrh</p>
     <h1>Rozvrh lekcí</h1>
-    <p class="lead">Rozvrh od ledna 2027. Středeční lekce v Přerově a úterní Vnitřní ponor v Olomouci běží jako dvanáctitýdenní kurzy, do středečních lekcí můžeš přijít i jednotlivě. Lipník nad Bečvou a Hradčany zatím upřesňuji. Na lekci nebo kurz se stačí ozvat na WhatsApp nebo e-mail.</p>
+    <p class="lead">Rozvrh od ledna 2027. Středeční lekce v Přerově a úterní Vnitřní ponor v Olomouci běží jako dvanáctitýdenní kurzy, do středečních lekcí můžeš přijít i jednotlivě. Hradčany zatím upřesňuji. Na lekci nebo kurz se stačí ozvat na WhatsApp nebo e-mail.</p>
   </div>
 </section>
 <section class="section">

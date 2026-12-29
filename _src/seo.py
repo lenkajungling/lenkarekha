@@ -90,7 +90,12 @@ def events():
                 "location": loc, "organizer": org, "performer": {"@type": "Person", "name": "Lenka Rekha"},
                 "offers": {"@type": "Offer", "price": price, "priceCurrency": "CZK", "url": url}}
     return [
-        ev("Pránájáma ve studiu Sangha", "2026-12-20T09:00+01:00", "2026-12-20T10:00+01:00", loc_sangha, "300", SITE + "dech.html#pranajama"),
+        ev("Pránájáma ve studiu Sangha", "2027-01-17T09:00+01:00", "2027-01-17T10:00+01:00", loc_sangha, "300", SITE + "dech.html#pranajama"),
+        ev("Pránájáma ve studiu Sangha", "2027-02-21T09:00+01:00", "2027-02-21T10:00+01:00", loc_sangha, "300", SITE + "dech.html#pranajama"),
+        ev("Pránájáma ve studiu Sangha", "2027-03-21T09:00+01:00", "2027-03-21T10:00+01:00", loc_sangha, "300", SITE + "dech.html#pranajama"),
+        ev("Pránájáma ve studiu Sangha", "2027-04-18T09:00+02:00", "2027-04-18T10:00+02:00", loc_sangha, "300", SITE + "dech.html#pranajama"),
+        ev("Pránájáma ve studiu Sangha", "2027-05-23T09:00+02:00", "2027-05-23T10:00+02:00", loc_sangha, "300", SITE + "dech.html#pranajama"),
+        ev("Pránájáma ve studiu Sangha", "2027-06-20T09:00+02:00", "2027-06-20T10:00+02:00", loc_sangha, "300", SITE + "dech.html#pranajama"),
     ]
 
 
