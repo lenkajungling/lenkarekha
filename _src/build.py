@@ -314,6 +314,8 @@ home = f"""
   </div>
 </section>
 
+{band('', 'lekce-bambus.jpg', 'Skupina cvičí jógu na bambusové terase s výhledem na moře', '<p class="band-quote">Nádech. Výdech. <span class="hand">Přítomný okamžik.</span></p>', 'right')}
+
 
 <section class="section s-foam wv-up wv-down">
   <div class="wrap story">
@@ -341,6 +343,8 @@ home = f"""
     <ul class="index" data-rv>{index_rows}</ul>
   </div>
 </section>
+
+{band('', 'freediving-kanon.jpg', 'Freediverka stoupá mezi skalními stěnami ke světlu', '<p class="band-quote">Nádech, který vydrží <span class="hand">déle, než si myslíš.</span></p>', '', 'center 40%')}
 
 
 <section class="section s-teal wv-up wv-down">
