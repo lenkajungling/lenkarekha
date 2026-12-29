@@ -151,7 +151,6 @@ def page(path, title, desc, body, current=None):
 </main>
 <footer class="site-footer wv-up">
   <div class="wrap">
-    <p class="foot-big">Dech, pohyb,<br>dotek, <span class="hand">voda.</span></p>
     <div class="foot-grid">
       <div>
         <div>{logo(pre)}</div>
@@ -194,7 +193,7 @@ def page(path, title, desc, body, current=None):
     </div>
   </div>
 </footer>
-<div class="mobile-cta"><a class="btn" href="{RES}" target="_blank" rel="noopener">Rezervovat</a><a class="btn ghost" href="{WA}" target="_blank" rel="noopener">WhatsApp</a></div>
+<div class="mobile-cta"><a class="btn" href="{WA}" target="_blank" rel="noopener">WhatsApp</a><a class="btn ghost" href="{pre}rozvrh.html">Rozvrh</a></div>
 <div class="depth" aria-hidden="true"><span class="depth-val">−0 m</span><span class="depth-line"><span class="depth-dot"></span></span></div>
 <script src="{pre}assets/main.js?v={VER}"></script>
 </body>
@@ -266,8 +265,9 @@ quiz_rows += ('<li><a href="podnikavky.html"><strong>Podnikám (nebo chci) a hle
               '<small>Neformální setkání v Přerově a okolí.</small><span class="go">→ Podnikavky Přerov</span></a></li>')
 
 
+PLAIN = {"dech": "pránájáma a dech", "pohyb": "jóga", "dotek": "masáže", "voda": "freediving"}
 index_rows = "".join(
-    (f'<li><a href="{sl}.html"><h3>{n}</h3><p>{d}</p><span class="arrow">→</span>'
+    (f'<li><a href="{sl}.html"><h3>{n} <span class="pl">{PLAIN[sl]}</span></h3><p>{d}</p><span class="arrow">→</span>'
      + (f'<img class="peek" src="assets/img/{img}" alt="" loading="lazy">' if img else '') + '</a></li>')
     for sl, n, subs, d, img in PILLARS)
 
@@ -276,11 +276,12 @@ MARQUEE = "".join(f"<span>{w}</span>" for w in ["dech", "pohyb", "dotek", "voda"
 home = f"""
 {band('', 'lenka-plaz-sirka.jpg', 'Usměvavá Lenka Rekha s rukama nad hlavou na pláži u moře', """
       <div class="band-text">
-        <h1>Dech, pohyb, dotek, <span class="hand">voda.</span><span class="sub">Cesta zpátky k sobě má víc podob.</span></h1>
-        <p class="lead">Jsem Lenka Rekha, lektorka jógy a jógové terapie, průvodkyně dechem a freediverka. Téměř deset let pomáhám lidem naslouchat vlastnímu tělu. Individuálně, ve skupině, offline i online. Lekce jógy vedu v Přerově, Olomouci, Lipníku nad Bečvou a Hradčanech.</p>
+        <p class="eyebrow hero-eyebrow">Dech · Pohyb · Dotek · Voda</p>
+        <h1>Jóga, dech a masáže <span class="hand">v Přerově a okolí.</span><span class="sub">Cesta zpátky k sobě má víc podob.</span></h1>
+        <p class="lead">Jsem Lenka Rekha, lektorka jógy a jógové terapie, průvodkyně dechem, freediverka a masérka. Téměř deset let pomáhám lidem naslouchat vlastnímu tělu, ve skupině i individuálně.</p>
         <div class="btn-row">
-          <a class="btn light" href="https://rekha-yoga.reservio.com" target="_blank" rel="noopener">Rezervovat termín</a>
-          <a class="btn outline-light" href="kontakt.html">Napsat mi</a>
+          <a class="btn light" href="https://wa.me/420778522095" target="_blank" rel="noopener">Napsat na WhatsApp</a>
+          <a class="btn outline-light" href="rozvrh.html">Rozvrh lekcí</a>
         </div>
       </div>""", "band-hero band-split", "18% 40%").replace('</section>', '<a class="scroll-cue" href="#co-hledas">ponoř se ↓</a></section>')}
 
@@ -314,7 +315,6 @@ home = f"""
   </div>
 </section>
 
-{band('', 'lekce-bambus.jpg', 'Skupina cvičí jógu na bambusové terase s výhledem na moře', '<p class="band-quote">Nádech. Výdech. <span class="hand">Přítomný okamžik.</span></p>', 'right')}
 
 <section class="section s-foam wv-up wv-down">
   <div class="wrap story">
@@ -343,7 +343,6 @@ home = f"""
   </div>
 </section>
 
-{band('', 'freediving-kanon.jpg', 'Freediverka stoupá mezi skalními stěnami ke světlu', '<p class="band-quote">Nádech, který vydrží <span class="hand">déle, než si myslíš.</span></p>', '', 'center 40%')}
 
 <section class="section s-teal wv-up wv-down">
   <div class="wrap">
@@ -362,14 +361,13 @@ home = f"""
   </div>
 </section>
 
-{seo.faq_html()}
-
-<section class="section s-deep wv-up" style="padding-top:clamp(5rem,9vw,7rem)">
+<section class="section s-deep wv-up" style="padding-top:clamp(5rem,9vw,7rem)" id="napis-mi">
   <div class="wrap contact-split">
     <div class="stack-lg">
       <p class="eyebrow">Kontakt</p>
       <h2>Napiš <span class="hand" style="color:var(--mint)">mi.</span></h2>
       <p class="lead">Ať už váháš, co je pro tebe to pravé, nebo přesně víš, co chceš. Odpovídám osobně, obvykle do 24 hodin.</p>
+      <div class="btn-row"><a class="btn light btn-wa" href="{WA}" target="_blank" rel="noopener">Napsat na WhatsApp</a></div>
       <ul class="contact-list">
         <li><span class="k">WhatsApp</span><a href="{WA}">{PHONE}</a></li>
         <li><span class="k">E-mail</span><a href="mailto:{EMAIL}">{EMAIL}</a></li>
@@ -379,6 +377,8 @@ home = f"""
     <div class="form-card" data-rv>{contact_form('')}</div>
   </div>
 </section>
+
+{seo.faq_html()}
 """
 page("index.html", "Lenka Rekha — dech, pohyb, dotek, voda",
      "Lenka Rekha: pránájáma, hravá flow, integrovaná terapie, intuitivní masáž a freediving. Přerov, Olomouc, Lipník nad Bečvou, Hradčany.",
