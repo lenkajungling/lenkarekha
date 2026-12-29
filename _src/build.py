@@ -294,7 +294,7 @@ home = f"""
     <div class="ctiles" data-rv>
       <a class="ctile" href="pohyb.html#kurzy"><span class="ct-when">Přerov · středa 16:45</span><h3>Integrovaná terapie</h3><span class="ct-dates">6. 1.–24. 3. · 12 lekcí</span><span class="ct-status ct-full">Obsazeno, přijímám náhradníky</span><span class="ct-price">3 600 Kč za kurz</span></a>
       <a class="ctile" href="pohyb.html#kurzy"><span class="ct-when">Přerov · středa 18:15</span><h3>Hravá flow</h3><span class="ct-dates">6. 1.–24. 3. · 12 lekcí</span><span class="ct-status ct-last">Poslední 2 místa</span><span class="ct-price">3 600 Kč za kurz</span></a>
-      <a class="ctile" href="voda.html#vnitrni-ponor"><span class="ct-when">Olomouc · úterý 17:45</span><h3>Vnitřní ponor</h3><span class="ct-dates">5. 1.–23. 3. · 12 lekcí</span><span class="ct-price">3 600 Kč za kurz</span></a>
+      <a class="ctile" href="voda.html#vnitrni-ponor"><span class="ct-when">Olomouc · úterý 17:45</span><h3>Vnitřní ponor</h3><span class="ct-dates">5. 1.–23. 3. · 12 lekcí</span><span class="ct-status ct-last">Poslední 4 místa</span><span class="ct-price">3 600 Kč za kurz</span></a>
       <a class="ctile" href="pohyb.html#kurzy"><span class="ct-when">Lipník nad Bečvou · pondělí 17:30</span><h3>Jóga pro všechny</h3><span class="ct-dates">11. 1.–15. 3. · 10 lekcí</span><span class="ct-price">2 500 Kč za kurz</span></a>
       <a class="ctile" href="pohyb.html#kurzy"><span class="ct-when">Lipník nad Bečvou · čtvrtek 15:30</span><h3>Jóga pro všechny</h3><span class="ct-dates">14. 1.–18. 3. · 10 lekcí</span><span class="ct-price">2 500 Kč za kurz</span></a>
       <a class="ctile" href="dech.html#pranajama"><span class="ct-when">Přerov · neděle 9:00</span><h3>Pránájáma</h3><span class="ct-dates">1× měsíčně od 17. 1. · 6 setkání</span><span class="ct-price">300 Kč · permanentka 1 800 Kč</span></a>
@@ -661,11 +661,11 @@ pillar_page("voda", "Voda", 'Nádech, který vydrží <span class="hand">déle.<
 <li>Pro dospělé 25+, kteří rádi zkoušejí nové věci.</li>
 </ul>
 <ul class="offer">
-<li><span>Kurz · 12 lekcí, úterý 17:45–18:45, Centrum Dákiní, Olomouc</span><span class="price">3 600 Kč</span></li>
+<li><span>Kurz · 12 lekcí, úterý 17:45–18:45, Centrum Dákiní, Olomouc<br><span class="st st-last">Poslední 4 místa</span></span><span class="price">3 600 Kč</span></li>
 <li><span>Jednotlivá lekce</span><span class="price">350 Kč</span></li>
 <li><span>Lekce v jámě (Čestlice / Deep Spot) s certifikovaným instruktorem</span><span class="price">podle domluvy</span></li>
 </ul>""",
-         """<h3>Další běh: 5. 1.–23. 3. 2027</h3><p>Každé úterý 17:45–18:45 v Centru Dákiní v Olomouci, 3 600 Kč. Místa ve skupině jsou omezená.</p>""" + ask("Přihlásit se na kurz", "kontakt.html?tema=Voda"),
+         """<h3>Další běh: 5. 1.–23. 3. 2027</h3><p>Každé úterý 17:45–18:45 v Centru Dákiní v Olomouci, 3 600 Kč. Zbývají poslední 4 místa.</p>""" + ask("Přihlásit se na kurz", "kontakt.html?tema=Voda"),
          ("meditace-bazen.jpg", "Lenka sedí se zavřenýma očima v meditaci na okraji bazénu, odráží se ve vodě")),
         ("retreat", "Retreat: V rytmu oceánu", "Amed, Bali, duben 2027",
          """<p>Tohle je víc než jógový retreat na Bali. Tohle je spojení s vodou a se sebou samým skrze opravdové uvolnění a bytí v přítomném okamžiku. Pod vodou to ani jinak nejde.</p>
@@ -747,7 +747,7 @@ page("firmy.html", "Pro firmy — Lenka Rekha", "Jógová terapie a dech pro fir
 # ======================= ROZVRH =======================
 rows = [
     ("lipnik", "Pondělí", "17:30–18:30", "Jóga pro všechny", "kurz 11. 1.–15. 3. 2027, 10 lekcí", "Lipník nad Bečvou", "Frida cafe", "2&nbsp;500&nbsp;Kč<small>za kurz</small>"),
-    ("olomouc", "Úterý", "17:45–18:45", "Vnitřní ponor", "kurz 5. 1.–23. 3. 2027, 12 lekcí", "Olomouc", "Centrum Dákiní", "3&nbsp;600&nbsp;Kč<small>za kurz, jednotlivě 350&nbsp;Kč</small>"),
+    ("olomouc", "Úterý", "17:45–18:45", "Vnitřní ponor", "kurz 5. 1.–23. 3. 2027, 12 lekcí · poslední 4 místa", "Olomouc", "Centrum Dákiní", "3&nbsp;600&nbsp;Kč<small>za kurz, jednotlivě 350&nbsp;Kč</small>"),
     ("prerov", "Středa", "16:45–18:00", "Integrovaná terapie", "kurz 6. 1.–24. 3. 2027, 12 lekcí · obsazeno, možnost náhradníka", "Přerov", "Jóga a Pilates", "3&nbsp;600&nbsp;Kč<small>za kurz, jednotlivě 350&nbsp;Kč</small>"),
     ("prerov", "Středa", "18:15–19:30", "Hravá flow", "kurz 6. 1.–24. 3. 2027, 12 lekcí · poslední 2 místa", "Přerov", "Jóga a Pilates", "3&nbsp;600&nbsp;Kč<small>za kurz, jednotlivě 350&nbsp;Kč</small>"),
     ("lipnik", "Čtvrtek", "15:30–16:30", "Jóga pro všechny", "kurz 14. 1.–18. 3. 2027, 10 lekcí", "Lipník nad Bečvou", "Frida cafe", "2&nbsp;500&nbsp;Kč<small>za kurz</small>"),
