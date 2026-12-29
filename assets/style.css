@@ -721,3 +721,8 @@ a.ctile, a.ctile:hover { color: var(--ink); }
   .nav .nav-top:has(.nav-pl) { padding-top: 6px; }
   .nav a.btn.nav-cta { align-self: center; }
 }
+/* Moje cesta: medailonek zhruba na výšku fotky */
+.medailon h1 { font-size: clamp(2.2rem, 3.6vw, 3.2rem); }
+.medailon .roles { font-size: 1.2rem; }
+.medailon .lead { font-size: 1.02rem; line-height: 1.6; margin: 0; }
+.medailon .stack { gap: 0.9rem; }

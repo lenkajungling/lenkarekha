@@ -447,8 +447,8 @@ cesta = f"""
 <section class="page-hero wv-down">
   <div class="wrap">
     <p class="crumbs"><a href="./">Domů</a> / Moje cesta</p>
-    <div class="split rev" style="align-items:end">
-    <div class="stack-lg">
+    <div class="split rev medailon" style="align-items:center">
+    <div class="stack">
     <h1>Kdo je Lenka Rekha?</h1>
     <p class="roles">učitelka · jogínka · freediverka · tanečnice · cestovatelka · propojovatelka</p>
     <p class="lead">Jsem lektorka jógy a jógové terapie s téměř desetiletou praxí a průvodkyně dechem, která kombinuje pránájámu s technikami z freedivingu.</p>
@@ -482,8 +482,9 @@ cesta = f"""
   <div class="wrap">
     <div class="section-head"><p class="eyebrow">Komunita · Podnikavky Přerov</p><h2>Setkání podnikavých <span class="hand">žen</span></h2></div>
     <div class="stack" style="max-width:66ch">
-      <p class="lead">Kromě vlastní praxe organizuji pravidelné neformální setkání pro ženy, které podnikají nebo o tom přemýšlí. 15. listopadu slavíme první narozeniny.</p>
-      <div><a class="btn" href="podnikavky.html">Chci vědět víc</a></div>
+      <p class="lead">Od října 2025 pořádám se Zuzanou Balcárkovou setkání pro ženy, které podnikají nebo o tom přemýšlí. Za první rok jsme se vzdělaly v AI, financích i brandingu, naučily se stanovit si cíle a navázaly spolupráce i přátelství. V roce 2027 pokračujeme v novém formátu.</p>
+      <p><strong>Nejbližší setkání:</strong> 7. 1. 2027, 8:30–11:30, workshop Vize 2027: podnikání jako Cesta hrdinky, IN&#8209;HUB Přerov. Vstup zdarma, nutná registrace.</p>
+      <div class="btn-row"><a class="btn" href="podnikavky.html">O Podnikavkách</a><a class="btn ghost" href="https://forms.cloud.microsoft/e/UynexP0HBZ" target="_blank" rel="noopener">Registrace na 7. 1.</a></div>
     </div>
   </div>
 </section>
