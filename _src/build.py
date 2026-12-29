@@ -314,7 +314,7 @@ home = f"""
   </div>
 </section>
 
-{band('', 'lekce-bambus.jpg', 'Skupina cvičí jógu na bambusové terase s výhledem na moře', '<p class="band-quote">Nádech. Výdech. <span class="hand">Přítomný okamžik.</span></p>', 'right')}
+{band('', 'plaz-skupina.jpg', 'Rozesmáté ženy po lekci jógy na pláži, s rukama nad hlavou', '<p class="band-quote">Jóga bez nálepek <span class="hand">a mantinelů.</span></p>', '', 'center 42%')}
 
 
 <section class="section s-foam wv-up wv-down">
@@ -343,7 +343,7 @@ home = f"""
   </div>
 </section>
 
-{band('', 'freediving-kanon.jpg', 'Freediverka stoupá mezi skalními stěnami ke světlu', '<p class="band-quote">Nádech, který vydrží <span class="hand">déle, než si myslíš.</span></p>', '', 'center 40%')}
+{band('', 'freediving-kanon.jpg', 'Freediverka stoupá mezi skalními stěnami ke světlu', '<p class="band-quote">Výdech, který vydrží <span class="hand">déle, než si myslíš.</span></p>', '', 'center 40%')}
 
 
 <section class="section s-teal wv-up wv-down">
