@@ -726,3 +726,19 @@ a.ctile, a.ctile:hover { color: var(--ink); }
 .medailon .roles { font-size: 1.2rem; }
 .medailon .lead { font-size: 1.02rem; line-height: 1.6; margin: 0; }
 .medailon .stack { gap: 0.9rem; }
+/* Úvod: jednoduchý přehled kurzů */
+.ksimple { list-style: none; margin: 2rem 0 0; padding: 0; border-top: 1px solid rgba(15,61,68,0.18); max-width: 900px; }
+.ksimple li { border-bottom: 1px solid rgba(15,61,68,0.18); }
+.ksimple a { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem 0.2rem; text-decoration: none; color: var(--ink); }
+.ksimple a:hover strong { color: var(--teal-deep); }
+.ks-what { display: flex; flex-direction: column; gap: 0.15rem; }
+.ks-what strong { font-family: var(--font-head); font-size: 1.3rem; color: var(--deep); transition: color 0.2s; }
+.ks-what small { color: var(--muted); font-size: 0.95rem; }
+.ks-go { flex-shrink: 0; font: 600 0.8rem var(--font-head); letter-spacing: 0.1em; text-transform: uppercase; color: var(--teal-deep); border: 1.5px solid currentColor; border-radius: 999px; padding: 0.55em 1.1em; }
+.ksimple a:hover .ks-go { background: var(--teal-deep); color: var(--white); }
+/* Medailonek: větší */
+.medailon h1 { font-size: clamp(2.6rem, 4.6vw, 4rem); }
+.medailon .roles { font-size: 1.35rem; }
+.medailon .lead { font-size: 1.12rem; line-height: 1.6; }
+.medailon .stack { gap: 1.1rem; }
+.ks-what strong { line-height: 1.2; }

@@ -293,17 +293,13 @@ home = f"""
     <div class="section-head courses-head">
       <p class="eyebrow">Od ledna 2027</p>
       <h2>Kurzy a pravidelné <span class="hand">lekce</span></h2>
-      <p class="lead">Pravidelná praxe v menších skupinkách. Vyber si, co ti sedí.</p>
+      <p class="lead">Pravidelná praxe v menších skupinkách. Termíny a podrobnosti najdeš u jednotlivých kurzů.</p>
     </div>
-    <div class="ctiles" data-rv>
-      <a class="ctile" href="pohyb.html#kurzy"><span class="ct-when">Přerov · středa 16:45</span><h3>Integrovaná terapie</h3><span class="ct-dates">6. 1.–24. 3. · 12 lekcí</span><span class="ct-status ct-full">Obsazeno, přijímám náhradníky</span><span class="ct-price">3 600 Kč za kurz</span></a>
-      <a class="ctile" href="pohyb.html#kurzy"><span class="ct-when">Přerov · středa 18:15</span><h3>Hravá flow</h3><span class="ct-dates">6. 1.–24. 3. · 12 lekcí</span><span class="ct-status ct-last">Poslední 2 místa</span><span class="ct-price">3 600 Kč za kurz</span></a>
-      <a class="ctile" href="voda.html#vnitrni-ponor"><span class="ct-when">Olomouc · úterý 17:45</span><h3>Vnitřní ponor</h3><span class="ct-dates">5. 1.–23. 3. · 12 lekcí</span><span class="ct-status ct-last">Poslední 4 místa</span><span class="ct-price">3 600 Kč za kurz</span></a>
-      <a class="ctile" href="pohyb.html#kurzy"><span class="ct-when">Lipník nad Bečvou · pondělí 17:30</span><h3>Jóga pro všechny</h3><span class="ct-dates">11. 1.–15. 3. · 10 lekcí</span><span class="ct-price">2 500 Kč za kurz</span></a>
-      <a class="ctile" href="pohyb.html#kurzy"><span class="ct-when">Lipník nad Bečvou · čtvrtek 15:30</span><h3>Jóga pro všechny</h3><span class="ct-dates">14. 1.–18. 3. · 10 lekcí</span><span class="ct-price">2 500 Kč za kurz</span></a>
-      <a class="ctile" href="dech.html#pranajama"><span class="ct-when">Přerov · neděle 9:00</span><h3>Pránájáma</h3><span class="ct-dates">1× měsíčně od 17. 1. · 6 setkání</span><span class="ct-price">300 Kč · permanentka 1 800 Kč</span></a>
-    </div>
-    <p class="courses-more"><a href="rozvrh.html">Celý rozvrh a přihláška →</a></p>
+    <ul class="ksimple" data-rv>
+      <li><a href="pohyb.html#kurzy"><span class="ks-what"><strong>Jóga v Přerově a Lipníku nad Bečvou</strong><small>Jógová terapie, hravá flow a jóga pro všechny</small></span><span class="ks-go">Pohyb →</span></a></li>
+      <li><a href="voda.html#vnitrni-ponor"><span class="ks-what"><strong>Vnitřní ponor v Olomouci</strong><small>Jóga, dech a freediving na suchu</small></span><span class="ks-go">Voda →</span></a></li>
+      <li><a href="dech.html#pranajama"><span class="ks-what"><strong>Pránájáma v Přerově</strong><small>Jednou měsíčně v neděli ráno</small></span><span class="ks-go">Dech →</span></a></li>
+    </ul>
   </div>
 </section>
 
