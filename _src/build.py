@@ -25,8 +25,8 @@ NAV_PLAIN = {"dech": "pránájáma", "pohyb": "jóga", "dotek": "masáže", "vod
 PILLARS = [
     ("dech", "Dech", [("dech.html#pranajama", "Lekce: Pránájáma a dechové techniky"), ("dech.html#workshopy", "Workshop: Flow State Reset"), ("voda.html#vnitrni-ponor", "Kurz: Vnitřní ponor (u Vody)")],
      "Pránájáma, dechové techniky a tříhodinový workshop Flow State Reset. Dech je i základ kurzu Vnitřní ponor u Vody.", "relaxace-podlozka.jpg"),
-    ("pohyb", "Pohyb", [("pohyb.html#individualne", "Lekce: Individuální"), ("pohyb.html#lekce", "Lekce: Skupinové"), ("pohyb.html#kurzy", "Kurzy: leden–březen 2027"), ("firmy.html", "Lekce: Pro firmy"), ("dech.html#workshopy", "Workshop: Flow State Reset (u Dechu)"), ("voda.html#vnitrni-ponor", "Kurz: Vnitřní ponor (u Vody)")],
-     "Jóga: hravá flow a integrovaná terapie ve skupině, individuální lekce a jóga pro firmy.", "pohyb-terasa.jpg"),
+    ("pohyb", "Pohyb", [("pohyb.html#individualne", "Lekce: Individuální"), ("pohyb.html#lekce", "Lekce: Skupinové"), ("pohyb.html#kurzy", "Kurzy: leden–březen 2027"), ("dech.html#workshopy", "Workshop: Flow State Reset (u Dechu)"), ("voda.html#vnitrni-ponor", "Kurz: Vnitřní ponor (u Vody)")],
+     "Jóga: hravá flow a integrovaná terapie ve skupině, kurzy a individuální lekce.", "pohyb-terasa.jpg"),
     ("dotek", "Dotek", [("dotek.html#intuitivni-masaz", "Intuitivní masáž")],
      "Masáž: intuitivní masáž, která spojuje sportovní masáž, aromaterapii, dech a thajskou masáž.", "dotek-ruce.jpg"),
     ("voda", "Voda", [("voda.html#vnitrni-ponor", "Kurz: Vnitřní ponor"), ("voda.html#retreat", "Retreat: V rytmu oceánu"), ("voda.html#freediving", "Kurz: Freediving (od léta 2027)")],
@@ -580,7 +580,7 @@ pillar_page("dech", "Dech", 'Dech je první <span class="hand">pohyb.</span>',
 
 # ---------- POHYB ----------
 pillar_page("pohyb", "Pohyb", 'Pohyb bez <span class="hand">mantinelů.</span>',
-    "Skupinové lekce hravá flow a integrovaná terapie, individuální lekce a lekce pro firmy.",
+    "Skupinové lekce hravá flow a integrovaná terapie, kurzy v Přerově a Lipníku a individuální lekce.",
     ("pohyb-terasa.jpg", "Skupina cvičí jógu s rukama nad hlavou na terase s výhledem na moře", "center 45%"),
     [
         ("individualne", "Lekce: Individuální", "Péče ušitá na míru",
@@ -620,10 +620,6 @@ pillar_page("pohyb", "Pohyb", 'Pohyb bez <span class="hand">mantinelů.</span>',
 </ul>
 </div>""",
          f"""<h3>Přihlas se na leden</h3><p>Místa ve skupině jsou omezená. Napiš mi, o který kurz máš zájem, a pošlu ti platební údaje.</p><div class="btn-row">{ask('Přihlásit se na kurz', 'kontakt.html?tema=Kurz')}</div><p style="font-size:.95rem">Nebo rovnou na <a href="{WA}">WhatsApp</a>.</p>""",
-         None),
-        ("firmy", "Lekce: Pro firmy", "Jóga a dech přímo u vás",
-         """<p>Pravidelné lekce jógové terapie pro týmy v Přerově a Olomouci. Ulevují zádům a hlavě, zlepšují posturu při dlouhém sezení a posilují odolnost vůči stresu. Začínáme nezávaznou úvodní lekcí.</p>""",
-         """<h3>Pro firmy</h3><p>Balíčky, ceny a reference firem najdeš na samostatné stránce.</p>""" + ask("Nabídka pro firmy", "firmy.html"),
          None),
     ],
     ["zuzka", "olga", "marketa"], "Nevíš, která lekce je pro tebe?", "Napiš mi pár vět o tom, co tě trápí nebo co hledáš. Společně najdeme cestu.")
@@ -687,7 +683,7 @@ pillar_page("voda", "Voda", 'Nádech, který vydrží <span class="hand">déle.<
 
 # ---------- PRO FIRMY ----------
 firmy_inner = """<div class="band-text">
-    <p class="crumbs"><a href="./">Domů</a> / <a href="pohyb.html">Pohyb</a> / Pro firmy</p>
+    <p class="crumbs"><a href="./">Domů</a> / Pro firmy</p>
     <h1>Pohyb a dech pro celý <span class="hand">tým.</span></h1>
     <p class="lead">Pravidelné lekce jógové terapie přímo u vás, v Přerově a Olomouci. Snižují bolest zad a hlavy, zlepšují posturu při dlouhodobém sezení a posilují odolnost vůči stresu.</p></div>"""
 firmy = f"""

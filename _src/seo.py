@@ -8,7 +8,7 @@ META = {
     "index.html": ("Jóga Přerov a Olomouc, dech a freediving | Lenka Rekha",
                    "Lekce jógy, jógové terapie a pránájámy v Přerově, Olomouci, Lipníku nad Bečvou a Hradčanech. Intuitivní masáž, workshopy, kurz freedivingu na suchu a retreat na Bali."),
     "pohyb.html": ("Jóga Přerov, Olomouc, Lipník: jógová terapie a hravá flow | Lenka Rekha",
-                   "Skupinové lekce jógy v Přerově, Olomouci, Lipníku nad Bečvou a Hradčanech, 200–350 Kč. Integrovaná jógová terapie pro všechny, hravá flow, individuální lekce a jóga pro firmy."),
+                   "Skupinové lekce jógy v Přerově, Olomouci, Lipníku nad Bečvou a Hradčanech, 200–350 Kč. Integrovaná jógová terapie pro všechny, hravá flow, kurzy a individuální lekce."),
     "dech.html": ("Pránájáma a dechové techniky Přerov, workshop Flow State Reset | Lenka Rekha",
                   "Pránájáma a dechové techniky ve studiu Sangha v Přerově. Tříhodinový workshop Flow State Reset: pohyb a dech pro zklidnění nervového systému."),
     "dotek.html": ("Intuitivní masáž Přerov | Lenka Rekha",
