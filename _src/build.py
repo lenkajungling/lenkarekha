@@ -194,6 +194,7 @@ def page(path, title, desc, body, current=None):
     </div>
   </div>
 </footer>
+<div class="mobile-cta"><a class="btn" href="{RES}" target="_blank" rel="noopener">Rezervovat</a><a class="btn ghost" href="{WA}" target="_blank" rel="noopener">WhatsApp</a></div>
 <div class="depth" aria-hidden="true"><span class="depth-val">−0 m</span><span class="depth-line"><span class="depth-dot"></span></span></div>
 <script src="{pre}assets/main.js?v={VER}"></script>
 </body>
@@ -282,6 +283,13 @@ home = f"""
           <a class="btn outline-light" href="kontakt.html">Napsat mi</a>
         </div>
       </div>""", "band-hero band-split", "18% 40%").replace('</section>', '<a class="scroll-cue" href="#co-hledas">ponoř se ↓</a></section>')}
+
+<section class="announce" aria-label="Novinka">
+  <div class="wrap announce-inner">
+    <p><span class="announce-tag">Od ledna 2027</span> <strong>Nové kurzy v Přerově, Olomouci a Lipníku nad Bečvou.</strong> Jógová terapie, hravá flow, jóga pro všechny i Vnitřní ponor.</p>
+    <a class="btn" href="rozvrh.html">Rozvrh a přihláška</a>
+  </div>
+</section>
 
 <section class="section s-white wv-up wv-down" id="co-hledas">
   <div class="wrap quiz">
@@ -538,7 +546,7 @@ pillar_page("dech", "Dech", 'Dech je první <span class="hand">pohyb.</span>',
         ("pranajama", "Lekce: Pránájáma a dechové techniky", "Klid, který si můžeš kdykoli přivolat",
          """<p><strong>Dechové techniky</strong> jsou praktické nástroje: jak prodloužit výdech, zklidnit nervový systém, soustředit se nebo prodloužit zádrž. Naučíš se je rychle a použiješ je hned, třeba před spaním, před důležitým jednáním nebo před ponorem. Propojuji je s poznatky z freedivingu.</p>
 <p><strong>Pránájáma</strong> jde hlouběji. Je to jedna z cest jógy, komplexní praxe, která pracuje s dechem, energií a pozorností zároveň. Nejde jen o techniku, ale o to, jak dech mění tvůj vnitřní stav. Potřebuje pravidelnost a čas, a o to víc ti dá.</p>""",
-         f"""<h3>Pránájáma 2027</h3><p>Neděle 17. 1., 21. 2., 21. 3., 18. 4., 23. 5. a 20. 6., vždy 9:00–10:00, <a href="{maps('Studio Sangha, ' + SANGHA)}" target="_blank" rel="noopener">studio Sangha</a> (nám. T. G. Masaryka 14), 300 Kč.</p><p>Dechové techniky tě naučím i individuálně, osobně nebo online.</p>""" + ask("Přihlásit se"),
+         f"""<h3>Pránájáma 2027</h3><p>Neděle 17. 1., 21. 2., 21. 3., 18. 4., 23. 5. a 20. 6., vždy 9:00–10:00, <a href="{maps('Studio Sangha, ' + SANGHA)}" target="_blank" rel="noopener">studio Sangha</a> (nám. T. G. Masaryka 14). Jednotlivý vstup 300 Kč, permanentka na všech 6 vstupů 1 800 Kč.</p><p>Dechové techniky tě naučím i individuálně, osobně nebo online.</p>""" + ask("Přihlásit se"),
          ("lenka-tanec.jpg", "Lenka se zavřenýma očima a úsměvem v pohybu, soustředěná na dech")),
         ("workshopy", "Workshop: Flow State Reset", "Lehkost, radost a stav flow",
          """<p>Tříhodinový workshop. Praktický vhled do propojení pohybu a dechu jako nástrojů vědomé seberegulace. Bez výkonu a bez tlaku na dokonalost.</p>
@@ -729,7 +737,7 @@ rows = [
     ("prerov", "Středa", "18:15–19:30", "Hravá flow", "kurz 6. 1.–24. 3. 2027, 12 lekcí", "Přerov", "Jóga a Pilates", "3&nbsp;600&nbsp;Kč<small>za kurz, jednotlivě 350&nbsp;Kč</small>"),
     ("lipnik", "Čtvrtek", "15:30–16:30", "Jóga pro všechny", "kurz 10 lekcí", "Lipník nad Bečvou", "Frida cafe", "2&nbsp;500&nbsp;Kč<small>za kurz</small>"),
     ("hradcany", "Čtvrtek", "18:00–19:00", "Jóga", "od ledna zatím nepotvrzeno", "Hradčany", "Sál OÚ", "200&nbsp;Kč"),
-    ("prerov", "Neděle", "9:00–10:00", "Pránájáma", "1× měsíčně: 17. 1., 21. 2., 21. 3., 18. 4., 23. 5., 20. 6.", "Přerov", "Studio Sangha", "300 Kč"),
+    ("prerov", "Neděle", "9:00–10:00", "Pránájáma", "1× měsíčně: 17. 1., 21. 2., 21. 3., 18. 4., 23. 5., 20. 6.", "Přerov", "Studio Sangha", "300&nbsp;Kč<small>permanentka 6 vstupů 1&nbsp;800&nbsp;Kč</small>"),
 ]
 ADDR = {pl: a for _, pl, a in PLACES}
 
@@ -741,8 +749,12 @@ def place_cell(city, pl):
     return f'{city}<small><a class="map-link" href="{maps(q)}" target="_blank" rel="noopener">{pl}</a></small>'
 
 
+from urllib.parse import quote as _q
+def wa_signup(d, t, l, city):
+    msg = f"Ahoj Lenko, mám zájem o lekci {l} ({d} {t}, {city}). Je ještě volné místo?"
+    return f'<a class="btn btn-sm" href="{WA}?text={_q(msg)}" target="_blank" rel="noopener" aria-label="Přihlásit se přes WhatsApp: {l}, {d} {t}">Přihlásit se</a>'
 trs = "".join(
-    f'<tr data-city="{c}"><td class="day">{d}</td><td>{t}</td><td>{l}{f"<small>{n}</small>" if n else ""}</td><td>{place_cell(city, pl)}</td><td>{p}</td></tr>'
+    f'<tr data-city="{c}"><td class="day">{d}</td><td>{t}</td><td>{l}{f"<small>{n}</small>" if n else ""}</td><td>{place_cell(city, pl)}</td><td>{p}</td><td class="signup">{wa_signup(d, t, l, city)}</td></tr>'
     for c, d, t, l, n, city, pl, p in rows)
 rozvrh = f"""
 <section class="page-hero wv-down">
@@ -763,7 +775,7 @@ rozvrh = f"""
     </div>
     <div class="table-wrap">
       <table>
-        <thead><tr><th>Den</th><th>Čas</th><th>Lekce</th><th>Místo</th><th>Cena</th></tr></thead>
+        <thead><tr><th>Den</th><th>Čas</th><th>Lekce</th><th>Místo</th><th>Cena</th><th><span class="sr-only">Přihláška</span></th></tr></thead>
         <tbody>{trs}</tbody>
       </table>
     </div>

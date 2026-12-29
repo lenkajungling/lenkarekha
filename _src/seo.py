@@ -31,7 +31,7 @@ FAQ = [
     ("Kde a kdy lekce jógy probíhají?",
      "V Přerově (Jóga a Pilates, studio Sangha), v Olomouci (centrum Dákiní), v Lipníku nad Bečvou (Frida cafe) a v Hradčanech (sál OÚ). Aktuální dny a časy najdeš v rozvrhu."),
     ("Kolik stojí lekce?",
-     "Skupinové lekce jógy stojí 200–350 Kč, dvanáctitýdenní kurzy 3 600 Kč. Balíček 5 individuálních lekcí je za 5 000 Kč, intuitivní masáž od 800 Kč, workshop Flow State Reset 900 Kč a kurz Vnitřní ponor 3 600 Kč."),
+     "Skupinové lekce jógy stojí 200–350 Kč, dvanáctitýdenní kurzy 3 600 Kč. Balíček 5 individuálních lekcí je za 5 000 Kč, intuitivní masáž od 800 Kč, pránájáma 300 Kč (permanentka na 6 vstupů 1 800 Kč), workshop Flow State Reset 900 Kč a kurz Vnitřní ponor 3 600 Kč."),
     ("Co je kurz Vnitřní ponor?",
      "Není to klasický jógový kurz ani kurz potápění. Je to dvanáct týdnů, ve kterých propojujeme metodiku freedivingu AIDA s jógou, dechem a všímavostí. Kurz má 12 lekcí ve studiu, lekce ve vodě s certifikovaným instruktorem se platí zvlášť."),
     ("Jaký je rozdíl mezi pránájámou a dechovými technikami?",

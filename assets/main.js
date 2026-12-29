@@ -38,6 +38,8 @@
       fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
         .then(function (r) {
           if (!r.ok) throw new Error('bad status');
+          var tema = form.querySelector('[name="tema"]');
+          if (window.lrCount) window.lrCount('formular-odeslan', location.pathname + (tema ? ' · ' + tema.value : ''));
           form.reset();
           status.className = 'form-status ok';
           status.textContent = 'Děkuju, zpráva dorazila. Ozvu se ti obvykle do 24 hodin.';
@@ -171,4 +173,19 @@
   for (var i = 0; i < sel.options.length; i++) {
     if (sel.options[i].text.indexOf(t) === 0) { sel.selectedIndex = i; break; }
   }
+})();
+
+// Měření kliknutí (GoatCounter): WhatsApp, telefon, e-mail, Reservio
+(function () {
+  function count(name, title) {
+    try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: name, title: title || location.pathname, event: true }); } catch (e) {}
+  }
+  window.lrCount = count;
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var h = a.getAttribute('href') || '';
+    var kind = h.indexOf('wa.me') > -1 ? 'klik-whatsapp' : h.indexOf('tel:') === 0 ? 'klik-telefon' : h.indexOf('mailto:') === 0 ? 'klik-email' : h.indexOf('reservio.com') > -1 ? 'klik-reservio' : '';
+    if (kind) count(kind, location.pathname + ' · ' + (a.textContent || '').trim().slice(0, 40));
+  }, true);
 })();
