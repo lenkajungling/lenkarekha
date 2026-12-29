@@ -832,10 +832,28 @@ podnikavky = f"""
     </div>
     <div class="aside-card" style="background:var(--sun-tint);color:var(--ink)" id="akce">
       <h3 style="color:var(--sun-dark)">Nejbližší setkání</h3>
-      <ul class="offer"><li><span><strong>7. 1. 2027</strong> · Workshop Vize 2027, IN&#8209;HUB Přerov</span></li></ul>
-      <p>Podrobnosti a registraci najdeš na webu IN&#8209;HUB.</p>
-      <a class="btn sun" href="https://inhubprerov.eu/workshop-vize-2027/" target="_blank" rel="noopener">Registrace na workshop</a>
+      <p><strong>Workshop Vize 2027: podnikání jako Cesta hrdinky</strong></p>
+      <ul class="offer"><li><span><strong>7. 1. 2027</strong> · 8:30–11:30</span></li><li><span><a class="pod-link" href="{maps('IN-HUB Přerov, Bratrská 2, Přerov')}" target="_blank" rel="noopener">IN&#8209;HUB Přerov</a>, Bratrská 2</span></li><li><span>Vstup zdarma, nutná registrace</span></li></ul>
+      <a class="btn sun" href="https://forms.cloud.microsoft/e/UynexP0HBZ" target="_blank" rel="noopener">Registrace</a>
+      <p style="font-size:.92rem;margin-top:.4rem"><a class="pod-link" href="https://inhubprerov.eu/workshop-vize-2027/" target="_blank" rel="noopener">Víc o akci na webu IN&#8209;HUB</a></p>
       <p style="font-size:.92rem;margin-top:.6rem">Nové stránky Podnikavek se připravují.</p>
+    </div>
+  </div>
+</section>
+<section class="section" id="workshop-2027">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow" style="color:var(--sun)">Nejbližší setkání · 7. 1. 2027</p><h2>Vize 2027: podnikání jako <span class="hand" style="color:var(--sun)">Cesta hrdinky</span></h2></div>
+    <div class="prose" style="max-width:760px">
+      <p>Vykročte do nového roku s jasným směrem, pevným plánem a oporou komunity. Začátek roku je ideální příležitostí zpomalit, ohlédnout se za uplynulými měsíci a vědomě si nastavit, kam chcete své podnikání posunout dál. Společně s IN&#8209;HUB Přerov vás zveme na novoroční dopolední setkání, kde si ujasníte svou podnikatelskou vizi pro rok 2027 a přetavíte ji v konkrétní, udržitelné kroky.</p>
+      <p><strong>Lektorka: Dita Palaščáková</strong>, zakladatelka Navigare, lektorka, koučka a facilitátorka. Věnuje se rozvoji lidského a organizačního potenciálu, leadershipu a provázení lidí obdobím změn a nejistoty.</p>
+      <h3>O čem bude řeč</h3>
+      <p>Podíváme se na podnikání jako na transformační příběh, ve kterém neroste jen váš byznys, ale i vy samotné. Pomocí reflexivních technik, práce s kartami Cesta hrdiny a sdílení v komunitě se zaměříme na tato témata:</p>
+      <ul><li>Kde se právě nacházím na své podnikatelské cestě a co si odnáším z roku 2026?</li><li>Jak vypadá úspěch podle mých vlastních měřítek?</li><li>Jaké příležitosti, výzvy a zdroje přináší rok 2027?</li><li>Jak proměnit vizi v konkrétní priority a první akční kroky?</li></ul>
+      <p>Odejdete s vlastním podnikatelským kompasem pro rok 2027, jasněji formulovanou vizí a podporou dalších žen na podobné vlně.</p>
+      <h3>Pro koho</h3>
+      <p>Pro začínající i zkušené podnikatelky, ženy na volné noze i ty, které o vlastním podnikání teprve uvažují. Formát je interaktivní: propojuje individuální reflexi, praktické plánování a networking v bezpečném a inspirativním prostředí IN&#8209;HUB Přerov.</p>
+      <p><strong>7. 1. 2027, 8:30–11:30 · IN&#8209;HUB Přerov, Bratrská 2 · vstup zdarma, nutná registrace</strong></p>
+      <div class="btn-row"><a class="btn sun" href="https://forms.cloud.microsoft/e/UynexP0HBZ" target="_blank" rel="noopener">Registrovat se</a></div>
     </div>
   </div>
 </section>
@@ -859,7 +877,7 @@ podnikavky = f"""
   <div class="wrap split">
     <div class="stack">
       <h2 style="color:var(--sun-dark)">Chceš vědět o dalších setkáních?</h2>
-      <p class="lead">Na workshop 7. 1. se registruj na webu IN-HUB. Sem mi nech kontakt a dám ti vědět o dalších setkáních Podnikavek.</p>
+      <p class="lead">Na workshop 7. 1. se registruj přes <a class="pod-link" href="https://forms.cloud.microsoft/e/UynexP0HBZ" target="_blank" rel="noopener">registrační formulář</a>. Sem mi nech kontakt a dám ti vědět o dalších setkáních Podnikavek.</p>
     </div>
     <div class="form-card">
       <form class="form" action="{FORM}" method="POST" data-ajax>
