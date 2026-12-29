@@ -284,10 +284,37 @@ home = f"""
         </div>
       </div>""", "band-hero band-split", "18% 40%").replace('</section>', '<a class="scroll-cue" href="#co-hledas">ponoř se ↓</a></section>')}
 
-<section class="announce" aria-label="Novinka">
-  <div class="wrap announce-inner">
-    <p><span class="announce-tag">Od ledna 2027</span> <strong>Nové kurzy v Přerově, Olomouci a Lipníku nad Bečvou.</strong> Jógová terapie, hravá flow, jóga pro všechny i Vnitřní ponor.</p>
-    <a class="btn" href="rozvrh.html">Rozvrh a přihláška</a>
+<section class="section s-deep wv-up courses-2027" id="kurzy-2027">
+  <div class="wrap">
+    <div class="section-head courses-head">
+      <p class="eyebrow">Od ledna 2027</p>
+      <h2>Nové kurzy, <span class="hand">nový začátek.</span></h2>
+      <p class="lead">Menší skupinky, individuální přístup a pravidelnost, díky které změnu opravdu ucítíš. Do kurzů se můžeš přihlásit už teď.</p>
+    </div>
+    <div class="course-cards" data-rv>
+      <a class="course-card" href="pohyb.html#kurzy">
+        <span class="cc-place">Přerov · středa</span>
+        <h3>Jógová terapie <span>&amp;</span> hravá flow</h3>
+        <ul class="cc-meta"><li>16:45 terapie, 18:15 flow</li><li>6. 1.–24. 3. · 12 lekcí</li></ul>
+        <p class="cc-price">3 600 Kč <small>za kurz · jednotlivě 350 Kč</small></p>
+        <span class="cc-link">O kurzech →</span>
+      </a>
+      <a class="course-card" href="voda.html#vnitrni-ponor">
+        <span class="cc-place">Olomouc · úterý</span>
+        <h3>Vnitřní ponor</h3>
+        <ul class="cc-meta"><li>17:45 · jóga, dech a freediving</li><li>5. 1.–23. 3. · 12 lekcí</li></ul>
+        <p class="cc-price">3 600 Kč <small>za kurz · jednotlivě 350 Kč</small></p>
+        <span class="cc-link">O kurzu →</span>
+      </a>
+      <a class="course-card" href="rozvrh.html">
+        <span class="cc-place">Lipník nad Bečvou · pondělí a čtvrtek</span>
+        <h3>Jóga pro všechny</h3>
+        <ul class="cc-meta"><li>Po 17:30 · Čt 15:30</li><li>Frida cafe · 10 lekcí</li></ul>
+        <p class="cc-price">2 500 Kč <small>za kurz</small></p>
+        <span class="cc-link">Rozvrh →</span>
+      </a>
+    </div>
+    <div class="btn-row courses-cta"><a class="btn light" href="rozvrh.html">Celý rozvrh a přihláška</a><a class="btn outline-light" href="{WA}" target="_blank" rel="noopener">Napsat na WhatsApp</a></div>
   </div>
 </section>
 
