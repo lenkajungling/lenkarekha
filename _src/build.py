@@ -288,34 +288,18 @@ home = f"""
   <div class="wrap">
     <div class="section-head courses-head">
       <p class="eyebrow">Od ledna 2027</p>
-      <h2>Nové kurzy, <span class="hand">nový začátek.</span></h2>
-      <p class="lead">Menší skupinky, individuální přístup a pravidelnost, díky které změnu opravdu ucítíš. Do kurzů se můžeš přihlásit už teď.</p>
+      <h2>Kurzy a pravidelné <span class="hand">lekce</span></h2>
+      <p class="lead">Pravidelná praxe v menších skupinkách. Vyber si, co ti sedí.</p>
     </div>
-    <div class="course-cards" data-rv>
-      <a class="course-card" href="pohyb.html#kurzy">
-        <span class="cc-place">Přerov · středa</span>
-        <h3>Jógová terapie <span>&amp;</span> hravá flow</h3>
-        <ul class="cc-meta"><li>6. 1.–24. 3. · 12 lekcí</li></ul>
-        <ul class="cc-status"><li><span class="st st-full">Obsazeno</span> 16:45 jógová terapie · zapíšu tě jako náhradníka</li><li><span class="st st-last">Poslední 2 místa</span> 18:15 hravá flow</li></ul>
-        <p class="cc-price">3 600 Kč <small>za kurz · jednotlivě 350 Kč</small></p>
-        <span class="cc-link">O kurzech →</span>
-      </a>
-      <a class="course-card" href="voda.html#vnitrni-ponor">
-        <span class="cc-place">Olomouc · úterý</span>
-        <h3>Vnitřní ponor</h3>
-        <ul class="cc-meta"><li>17:45 · jóga, dech a freediving</li><li>5. 1.–23. 3. · 12 lekcí</li></ul>
-        <p class="cc-price">3 600 Kč <small>za kurz · jednotlivě 350 Kč</small></p>
-        <span class="cc-link">O kurzu →</span>
-      </a>
-      <a class="course-card" href="rozvrh.html">
-        <span class="cc-place">Lipník nad Bečvou · pondělí a čtvrtek</span>
-        <h3>Jóga pro všechny</h3>
-        <ul class="cc-meta"><li>Po 17:30 · 11. 1.–15. 3.</li><li>Čt 15:30 · 14. 1.–18. 3.</li><li>Frida cafe · 10 lekcí</li></ul>
-        <p class="cc-price">2 500 Kč <small>za kurz</small></p>
-        <span class="cc-link">Rozvrh →</span>
-      </a>
+    <div class="ctiles" data-rv>
+      <a class="ctile" href="pohyb.html#kurzy"><span class="ct-when">Přerov · středa 16:45</span><h3>Integrovaná terapie</h3><span class="ct-dates">6. 1.–24. 3. · 12 lekcí</span><span class="ct-status ct-full">Obsazeno, přijímám náhradníky</span><span class="ct-price">3 600 Kč za kurz</span></a>
+      <a class="ctile" href="pohyb.html#kurzy"><span class="ct-when">Přerov · středa 18:15</span><h3>Hravá flow</h3><span class="ct-dates">6. 1.–24. 3. · 12 lekcí</span><span class="ct-status ct-last">Poslední 2 místa</span><span class="ct-price">3 600 Kč za kurz</span></a>
+      <a class="ctile" href="voda.html#vnitrni-ponor"><span class="ct-when">Olomouc · úterý 17:45</span><h3>Vnitřní ponor</h3><span class="ct-dates">5. 1.–23. 3. · 12 lekcí</span><span class="ct-price">3 600 Kč za kurz</span></a>
+      <a class="ctile" href="pohyb.html#kurzy"><span class="ct-when">Lipník nad Bečvou · pondělí 17:30</span><h3>Jóga pro všechny</h3><span class="ct-dates">11. 1.–15. 3. · 10 lekcí</span><span class="ct-price">2 500 Kč za kurz</span></a>
+      <a class="ctile" href="pohyb.html#kurzy"><span class="ct-when">Lipník nad Bečvou · čtvrtek 15:30</span><h3>Jóga pro všechny</h3><span class="ct-dates">14. 1.–18. 3. · 10 lekcí</span><span class="ct-price">2 500 Kč za kurz</span></a>
+      <a class="ctile" href="dech.html#pranajama"><span class="ct-when">Přerov · neděle 9:00</span><h3>Pránájáma</h3><span class="ct-dates">1× měsíčně od 17. 1. · 6 setkání</span><span class="ct-price">300 Kč · permanentka 1 800 Kč</span></a>
     </div>
-    <div class="btn-row courses-cta"><a class="btn" href="rozvrh.html">Celý rozvrh a přihláška</a><a class="btn ghost" href="{WA}" target="_blank" rel="noopener">Napsat na WhatsApp</a></div>
+    <p class="courses-more"><a href="rozvrh.html">Celý rozvrh a přihláška →</a></p>
   </div>
 </section>
 
@@ -612,22 +596,25 @@ pillar_page("pohyb", "Pohyb", 'Pohyb bez <span class="hand">mantinelů.</span>',
 <p>Lekce probíhají v Přerově, Olomouci, Lipníku nad Bečvou a Hradčanech. Jednotlivá lekce 200–350 Kč, kurzy od 2 500 Kč.</p>""",
          """<h3>Přijď na lekci</h3><p>Všechny časy najdeš v rozvrhu. Místo si rezervuj přes WhatsApp.</p>""" + ask("Rozvrh lekcí", "rozvrh.html"),
          ("lekce-studio.jpg", "Lenka upravuje pozici trojúhelníku skupině ve světlém studiu")),
-        ("kurzy", "Kurzy: leden–březen 2027", "Dvanáct středečních lekcí v Přerově",
-         f"""<p>Od ledna otevírám dva nové kurzy. Dvanáct lekcí, každou středu od <strong>6. 1. do 24. 3. 2027</strong>, ve studiu <a href="{maps('Jóga a Pilates, Žerotínovo nám. 14, 750 02 Přerov')}" target="_blank" rel="noopener">Jóga a Pilates</a> na Žerotínově náměstí.</p>
+        ("kurzy", "Kurzy: leden–březen 2027", "Kurzy v Přerově a Lipníku nad Bečvou",
+         f"""<p>Od ledna otevírám kurzy v Přerově a v Lipníku nad Bečvou. Menší skupinky, individuálnější přístup, společná WhatsApp skupinka a každý týden tip, jak si praxi přenést do běžného dne.</p>
+<div class="kurz-group">
+<h3>Přerov · každá středa</h3>
+<p class="kurz-info">6. 1.–24. 3. 2027 · 12 lekcí · studio <a href="{maps('Jóga a Pilates, Žerotínovo nám. 14, 750 02 Přerov')}" target="_blank" rel="noopener">Jóga a Pilates</a>, Žerotínovo nám. 14</p>
 <ul class="offer">
-<li><span><strong>Integrovaná terapie</strong> · středa 16:45–18:00 · pro všechny<br><span class="st st-full">Obsazeno</span> zapíšu tě jako náhradníka</span><span class="price">3 600 Kč</span></li>
-<li><span><strong>Hravá flow</strong> · středa 18:15–19:30 · pro mírně pokročilé a pokročilé<br><span class="st st-last">Poslední 2 místa</span></span><span class="price">3 600 Kč</span></li>
+<li><span><strong>Integrovaná terapie</strong> · 16:45–18:00 · pro všechny<br><span class="st st-full">Obsazeno</span> zapíšu tě jako náhradníka</span><span class="price">3 600 Kč</span></li>
+<li><span><strong>Hravá flow</strong> · 18:15–19:30 · pro mírně pokročilé a pokročilé<br><span class="st st-last">Poslední 2 místa</span></span><span class="price">3 600 Kč</span></li>
 <li><span><strong>Jednotlivá lekce</strong> · když nemůžeš na celý kurz</span><span class="price">350 Kč</span></li>
 </ul>
-<p><strong>Lipník nad Bečvou:</strong> od ledna jóga pro všechny ve Frida cafe: pondělí 17:30–18:30 (11. 1.–15. 3.) a čtvrtek 15:30–16:30 (14. 1.–18. 3.), kurz 10 lekcí za 2 500 Kč.</p>
-<h3>Co v kurzu dostaneš</h3>
-<ul>
-<li>12 lekcí v menší skupince, takže mám čas na každého a přístup je individuálnější</li>
-<li>společnou WhatsApp skupinku pro dotazy a sdílení</li>
-<li>každý týden tip, jak si praxi přenést do běžného dne</li>
+</div>
+<div class="kurz-group">
+<h3>Lipník nad Bečvou · pondělí a čtvrtek</h3>
+<p class="kurz-info">Jóga pro všechny · 10 lekcí · <a href="{maps('Frida cafe, Losertova 624/12, 751 31 Lipník nad Bečvou')}" target="_blank" rel="noopener">Frida cafe</a>, Losertova 12</p>
+<ul class="offer">
+<li><span><strong>Pondělí</strong> · 17:30–18:30 · 11. 1.–15. 3. 2027</span><span class="price">2 500 Kč</span></li>
+<li><span><strong>Čtvrtek</strong> · 15:30–16:30 · 14. 1.–18. 3. 2027</span><span class="price">2 500 Kč</span></li>
 </ul>
-<h3>Vyzkoušej si to ještě letos</h3>
-<p>Nevíš, který kurz je pro tebe? Přijď do <strong>16. 12.</strong> na jednu středeční lekci (350 Kč), vyzkoušej si ji a podle toho se přihlas na leden.</p>""",
+</div>""",
          f"""<h3>Přihlas se na leden</h3><p>Místa ve skupině jsou omezená. Napiš mi, o který kurz máš zájem, a pošlu ti platební údaje.</p><div class="btn-row">{ask('Přihlásit se na kurz', 'kontakt.html?tema=Kurz')}</div><p style="font-size:.95rem">Nebo rovnou na <a href="{WA}">WhatsApp</a>.</p>""",
          None),
         ("firmy", "Lekce: Pro firmy", "Jóga a dech přímo u vás",
@@ -845,8 +832,10 @@ podnikavky = f"""
     </div>
     <div class="aside-card" style="background:var(--sun-tint);color:var(--ink)" id="akce">
       <h3 style="color:var(--sun-dark)">Nejbližší setkání</h3>
-      <ul class="offer"><li><span><strong>15. 11. 2026</strong> · první narozeniny Podnikavek 🎉</span></li></ul>
-      <p>Čas a místo ti pošlu po <a class="pod-link" href="#prihlaska">přihlášení</a>.</p>
+      <ul class="offer"><li><span><strong>7. 1. 2027</strong> · Workshop Vize 2027, IN&#8209;HUB Přerov</span></li></ul>
+      <p>Podrobnosti a registraci najdeš na webu IN&#8209;HUB.</p>
+      <a class="btn sun" href="https://inhubprerov.eu/workshop-vize-2027/" target="_blank" rel="noopener">Registrace na workshop</a>
+      <p style="font-size:.92rem;margin-top:.6rem">Nové stránky Podnikavek se připravují.</p>
     </div>
   </div>
 </section>
@@ -869,8 +858,8 @@ podnikavky = f"""
 <section class="section" style="background:var(--sun-tint)" id="prihlaska">
   <div class="wrap split">
     <div class="stack">
-      <h2 style="color:var(--sun-dark)">Přihlas se na nejbližší setkání</h2>
-      <p class="lead">Stačí pár údajů. Pošlu ti podrobnosti a místo konání.</p>
+      <h2 style="color:var(--sun-dark)">Chceš vědět o dalších setkáních?</h2>
+      <p class="lead">Na workshop 7. 1. se registruj na webu IN-HUB. Sem mi nech kontakt a dám ti vědět o dalších setkáních Podnikavek.</p>
     </div>
     <div class="form-card">
       <form class="form" action="{FORM}" method="POST" data-ajax>
@@ -883,7 +872,7 @@ podnikavky = f"""
         <label for="p-how">Jak dlouho podnikáš (nebo plánuješ)?<input id="p-how" name="podnikani" type="text"></label>
         <label for="p-exp">Co od setkání očekáváš?<textarea id="p-exp" name="ocekavani"></textarea></label>
         <p class="form-note">Údaje použiju jen k organizaci setkání. Víc v <a href="gdpr.html">zásadách ochrany osobních údajů</a>.</p>
-        <div class="btn-row"><button class="btn sun" type="submit">Přihlásit se</button></div>
+        <div class="btn-row"><button class="btn sun" type="submit">Dej mi vědět</button></div>
         <p class="form-status" role="status" aria-live="polite"></p>
       </form>
     </div>
