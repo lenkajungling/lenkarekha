@@ -21,6 +21,7 @@ import hashlib as _h
 VER = _h.md5((Path(__file__).resolve().parent.parent / "assets/style.css").read_bytes() + (Path(__file__).resolve().parent.parent / "assets/main.js").read_bytes()).hexdigest()[:8]
 
 # Čtyři pilíře: (slug, název, podpoložky (odkaz, text), krátký popis, fotka)
+NAV_PLAIN = {"dech": "pránájáma", "pohyb": "jóga", "dotek": "masáže", "voda": "freediving"}
 PILLARS = [
     ("dech", "Dech", [("dech.html#pranajama", "Lekce: Pránájáma a dechové techniky"), ("dech.html#workshopy", "Workshop: Flow State Reset"), ("voda.html#vnitrni-ponor", "Kurz: Vnitřní ponor (u Vody)")],
      "Pránájáma, dechové techniky a tříhodinový workshop Flow State Reset. Dech je i základ kurzu Vnitřní ponor u Vody.", "relaxace-podlozka.jpg"),
@@ -98,7 +99,9 @@ def page(path, title, desc, body, current=None):
     def item(slug, label, subs):
         cur = ' aria-current="page"' if slug == current else ""
         sub = "".join(f'<a href="{pre}{h}">{t}</a>' for h, t in subs)
-        return (f'<div class="nav-item"><a class="nav-top" href="{pre}{slug}.html"{cur}>{label}</a>'
+        plain = NAV_PLAIN.get(slug, "")
+        lab = f'{label}<span class="nav-pl">{plain}</span>' if plain else label
+        return (f'<div class="nav-item"><a class="nav-top" href="{pre}{slug}.html"{cur}>{lab}</a>'
                 f'<div class="nav-sub">{sub}</div></div>')
     nav = [item(sl, n, subs) for sl, n, subs, *_ in PILLARS]
     nav.append(item("moje-cesta", "Moje cesta", CESTA_SUB))
