@@ -284,7 +284,7 @@ home = f"""
         </div>
       </div>""", "band-hero band-split", "18% 40%").replace('</section>', '<a class="scroll-cue" href="#co-hledas">ponoř se ↓</a></section>')}
 
-<section class="section s-deep wv-up courses-2027" id="kurzy-2027">
+<section class="section wv-up courses-2027" id="kurzy-2027">
   <div class="wrap">
     <div class="section-head courses-head">
       <p class="eyebrow">Od ledna 2027</p>
@@ -295,7 +295,8 @@ home = f"""
       <a class="course-card" href="pohyb.html#kurzy">
         <span class="cc-place">Přerov · středa</span>
         <h3>Jógová terapie <span>&amp;</span> hravá flow</h3>
-        <ul class="cc-meta"><li>16:45 terapie, 18:15 flow</li><li>6. 1.–24. 3. · 12 lekcí</li></ul>
+        <ul class="cc-meta"><li>6. 1.–24. 3. · 12 lekcí</li></ul>
+        <ul class="cc-status"><li><span class="st st-full">Obsazeno</span> 16:45 jógová terapie · zapíšu tě jako náhradníka</li><li><span class="st st-last">Poslední 2 místa</span> 18:15 hravá flow</li></ul>
         <p class="cc-price">3 600 Kč <small>za kurz · jednotlivě 350 Kč</small></p>
         <span class="cc-link">O kurzech →</span>
       </a>
@@ -309,12 +310,12 @@ home = f"""
       <a class="course-card" href="rozvrh.html">
         <span class="cc-place">Lipník nad Bečvou · pondělí a čtvrtek</span>
         <h3>Jóga pro všechny</h3>
-        <ul class="cc-meta"><li>Po 17:30 · Čt 15:30</li><li>Frida cafe · 10 lekcí</li></ul>
+        <ul class="cc-meta"><li>Po 17:30 · 11. 1.–15. 3.</li><li>Čt 15:30 · 14. 1.–18. 3.</li><li>Frida cafe · 10 lekcí</li></ul>
         <p class="cc-price">2 500 Kč <small>za kurz</small></p>
         <span class="cc-link">Rozvrh →</span>
       </a>
     </div>
-    <div class="btn-row courses-cta"><a class="btn light" href="rozvrh.html">Celý rozvrh a přihláška</a><a class="btn outline-light" href="{WA}" target="_blank" rel="noopener">Napsat na WhatsApp</a></div>
+    <div class="btn-row courses-cta"><a class="btn" href="rozvrh.html">Celý rozvrh a přihláška</a><a class="btn ghost" href="{WA}" target="_blank" rel="noopener">Napsat na WhatsApp</a></div>
   </div>
 </section>
 
@@ -614,11 +615,11 @@ pillar_page("pohyb", "Pohyb", 'Pohyb bez <span class="hand">mantinelů.</span>',
         ("kurzy", "Kurzy: leden–březen 2027", "Dvanáct středečních lekcí v Přerově",
          f"""<p>Od ledna otevírám dva nové kurzy. Dvanáct lekcí, každou středu od <strong>6. 1. do 24. 3. 2027</strong>, ve studiu <a href="{maps('Jóga a Pilates, Žerotínovo nám. 14, 750 02 Přerov')}" target="_blank" rel="noopener">Jóga a Pilates</a> na Žerotínově náměstí.</p>
 <ul class="offer">
-<li><span><strong>Integrovaná terapie</strong> · středa 16:45–18:00 · pro všechny</span><span class="price">3 600 Kč</span></li>
-<li><span><strong>Hravá flow</strong> · středa 18:15–19:30 · pro mírně pokročilé a pokročilé</span><span class="price">3 600 Kč</span></li>
+<li><span><strong>Integrovaná terapie</strong> · středa 16:45–18:00 · pro všechny<br><span class="st st-full">Obsazeno</span> zapíšu tě jako náhradníka</span><span class="price">3 600 Kč</span></li>
+<li><span><strong>Hravá flow</strong> · středa 18:15–19:30 · pro mírně pokročilé a pokročilé<br><span class="st st-last">Poslední 2 místa</span></span><span class="price">3 600 Kč</span></li>
 <li><span><strong>Jednotlivá lekce</strong> · když nemůžeš na celý kurz</span><span class="price">350 Kč</span></li>
 </ul>
-<p><strong>Lipník nad Bečvou:</strong> od ledna jóga pro všechny v pondělí 17:30–18:30 a ve čtvrtek 15:30–16:30 ve Frida cafe, kurz 10 lekcí za 2 500 Kč.</p>
+<p><strong>Lipník nad Bečvou:</strong> od ledna jóga pro všechny ve Frida cafe: pondělí 17:30–18:30 (11. 1.–15. 3.) a čtvrtek 15:30–16:30 (14. 1.–18. 3.), kurz 10 lekcí za 2 500 Kč.</p>
 <h3>Co v kurzu dostaneš</h3>
 <ul>
 <li>12 lekcí v menší skupince, takže mám čas na každého a přístup je individuálnější</li>
@@ -758,11 +759,11 @@ page("firmy.html", "Pro firmy — Lenka Rekha", "Jógová terapie a dech pro fir
 
 # ======================= ROZVRH =======================
 rows = [
-    ("lipnik", "Pondělí", "17:30–18:30", "Jóga pro všechny", "kurz 10 lekcí", "Lipník nad Bečvou", "Frida cafe", "2&nbsp;500&nbsp;Kč<small>za kurz</small>"),
+    ("lipnik", "Pondělí", "17:30–18:30", "Jóga pro všechny", "kurz 11. 1.–15. 3. 2027, 10 lekcí", "Lipník nad Bečvou", "Frida cafe", "2&nbsp;500&nbsp;Kč<small>za kurz</small>"),
     ("olomouc", "Úterý", "17:45–18:45", "Vnitřní ponor", "kurz 5. 1.–23. 3. 2027, 12 lekcí", "Olomouc", "Centrum Dákiní", "3&nbsp;600&nbsp;Kč<small>za kurz, jednotlivě 350&nbsp;Kč</small>"),
-    ("prerov", "Středa", "16:45–18:00", "Integrovaná terapie", "kurz 6. 1.–24. 3. 2027, 12 lekcí", "Přerov", "Jóga a Pilates", "3&nbsp;600&nbsp;Kč<small>za kurz, jednotlivě 350&nbsp;Kč</small>"),
-    ("prerov", "Středa", "18:15–19:30", "Hravá flow", "kurz 6. 1.–24. 3. 2027, 12 lekcí", "Přerov", "Jóga a Pilates", "3&nbsp;600&nbsp;Kč<small>za kurz, jednotlivě 350&nbsp;Kč</small>"),
-    ("lipnik", "Čtvrtek", "15:30–16:30", "Jóga pro všechny", "kurz 10 lekcí", "Lipník nad Bečvou", "Frida cafe", "2&nbsp;500&nbsp;Kč<small>za kurz</small>"),
+    ("prerov", "Středa", "16:45–18:00", "Integrovaná terapie", "kurz 6. 1.–24. 3. 2027, 12 lekcí · obsazeno, možnost náhradníka", "Přerov", "Jóga a Pilates", "3&nbsp;600&nbsp;Kč<small>za kurz, jednotlivě 350&nbsp;Kč</small>"),
+    ("prerov", "Středa", "18:15–19:30", "Hravá flow", "kurz 6. 1.–24. 3. 2027, 12 lekcí · poslední 2 místa", "Přerov", "Jóga a Pilates", "3&nbsp;600&nbsp;Kč<small>za kurz, jednotlivě 350&nbsp;Kč</small>"),
+    ("lipnik", "Čtvrtek", "15:30–16:30", "Jóga pro všechny", "kurz 14. 1.–18. 3. 2027, 10 lekcí", "Lipník nad Bečvou", "Frida cafe", "2&nbsp;500&nbsp;Kč<small>za kurz</small>"),
     ("hradcany", "Čtvrtek", "18:00–19:00", "Jóga", "od ledna zatím nepotvrzeno", "Hradčany", "Sál OÚ", "200&nbsp;Kč"),
     ("prerov", "Neděle", "9:00–10:00", "Pránájáma", "1× měsíčně: 17. 1., 21. 2., 21. 3., 18. 4., 23. 5., 20. 6.", "Přerov", "Studio Sangha", "300&nbsp;Kč<small>permanentka 6 vstupů 1&nbsp;800&nbsp;Kč</small>"),
 ]
@@ -778,8 +779,9 @@ def place_cell(city, pl):
 
 from urllib.parse import quote as _q
 def wa_signup(d, t, l, city):
-    msg = f"Ahoj Lenko, mám zájem o lekci {l} ({d} {t}, {city}). Je ještě volné místo?"
-    return f'<a class="btn btn-sm" href="{WA}?text={_q(msg)}" target="_blank" rel="noopener" aria-label="Přihlásit se přes WhatsApp: {l}, {d} {t}">Přihlásit se</a>'
+    msg = (f"Ahoj Lenko, kurz {l} ({d} {t}, {city}) je obsazený. Můžeš mě zapsat jako náhradníka?" if l == "Integrovaná terapie" and d == "Středa"
+           else f"Ahoj Lenko, mám zájem o lekci {l} ({d} {t}, {city}). Je ještě volné místo?")
+    return f'<a class="btn btn-sm" href="{WA}?text={_q(msg)}" target="_blank" rel="noopener" aria-label="Přihlásit se přes WhatsApp: {l}, {d} {t}">{"Náhradník" if "obsazen" in msg else "Přihlásit se"}</a>'
 trs = "".join(
     f'<tr data-city="{c}"><td class="day">{d}</td><td>{t}</td><td>{l}{f"<small>{n}</small>" if n else ""}</td><td>{place_cell(city, pl)}</td><td>{p}</td><td class="signup">{wa_signup(d, t, l, city)}</td></tr>'
     for c, d, t, l, n, city, pl, p in rows)
