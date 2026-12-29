@@ -333,7 +333,7 @@ home = f"""
 </section>
 
 
-<section class="section s-mint wv-up" id="spoluprace">
+<section class="section s-mint wv-up wv-down" id="spoluprace">
   <div class="wrap">
     <div class="section-head stack" style="margin-bottom:2.6rem;max-width:820px">
       <p class="eyebrow">Čtyři cesty k sobě</p>
